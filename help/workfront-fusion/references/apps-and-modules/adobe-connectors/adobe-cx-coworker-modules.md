@@ -127,20 +127,20 @@ ht-degree: 5%
  <col> 
  <tbody> 
   <tr> 
-   <td>[！UICONTROL Include原始结果] <i>（可选，高级）</i></td> 
+   <td>[!UICONTROL Include原始结果] <i>（可选，高级）</i></td> 
    <td> <p>此选项默认处于关闭状态。 在输出中包含完整的同事响应。 响应可能包含敏感信息。</p> </td> 
   </tr> 
   <tr> 
    <td>[!UICONTROL 连接]</td> 
-   <td> <p>Select与您在原始<b>[！UICONTROL运行提示]</b>执行中使用的连接相同。</p> </td> 
+   <td> <p>Select与您在原始<b>[!UICONTROL 运行提示]</b>执行中使用的连接相同。</p> </td> 
   </tr> 
   <tr> 
-   <td>[！UICONTROL任务ID]</td> 
-   <td> <p>映射<b>[！UICONTROL返回的任务ID运行提示]</b>。 与返回的内容完全相同，保留为文本。</p> </td> 
+   <td>[!UICONTROL 任务ID]</td> 
+   <td> <p>映射<b>[!UICONTROL 返回的任务ID运行提示]</b>。 与返回的内容完全相同，保留为文本。</p> </td> 
   </tr> 
   <tr> 
-   <td>[！UICONTROL Workfront实例] <i>（可选，高级）</i></td> 
-   <td> <p>Select与您在原始<b>[！UICONTROL中用于运行提示]</b>执行或映射该执行的<b>[！UICONTROL Workfront实例URL]</b>输出的Workfront实例相同。</p><p>有关详细信息，请参阅本文中的<a href="#workfront-instance">Workfront实例</a>。</p> </td> 
+   <td>[!UICONTROL Workfront实例] <i>（可选，高级）</i></td> 
+   <td> <p>Select与您在原始<b>[!UICONTROL 中用于运行提示]</b>执行或映射该执行的<b>[!UICONTROL Workfront实例URL]</b>输出的Workfront实例相同。</p><p>有关详细信息，请参阅本文中的<a href="#workfront-instance">Workfront实例</a>。</p> </td> 
   </tr> 
  </tbody> 
 </table>
@@ -160,23 +160,23 @@ ht-degree: 5%
    <td> <p>Select您的同事连接。 有关说明，请参阅本文中的<a href="#connect-adobe-cx-coworker-to-workfront-fusion" class="MCXref xref">将Adobe CX Enterprise Coworker连接到Workfront Fusion</a>。</p> </td> 
   </tr> 
   <tr> 
-   <td>[！UICONTROL用户提示]</td> 
+   <td>[!UICONTROL 用户提示]</td> 
    <td> <p>输入您的说明。 您可以使用早期模块中的多行并映射信息。</p> </td> 
   </tr> 
   <tr> 
-   <td>[！UICONTROL Workfront实例] <i>（可选，高级）</i></td> 
+   <td>[!UICONTROL Workfront实例] <i>（可选，高级）</i></td> 
    <td> <p>Select您希望同事使用的Workfront实例。 将此字段留空将使用同事的默认上下文。</p><p>有关详细信息，请参阅本文中的<a href="#workfront-instance">Workfront实例</a>。</p> </td> 
   </tr> 
   <tr> 
-   <td>[！UICONTROL等待完成] <i>（可选，高级）</i></td> 
+   <td>[!UICONTROL 等待完成] <i>（可选，高级）</i></td> 
    <td> <p>此选项默认处于打开状态。 如果希望模块等待任务完成或需要注意，请启用此选项。 将其关闭以立即返回初始结果。</p><p>有关详细信息，请参阅本文中的<a href="#wait-for-completion">等待完成</a>。</p> </td> 
   </tr> 
   <tr> 
-   <td>[！UICONTROL确认所有工具操作] <i>（可选，高级）</i></td> 
+   <td>[!UICONTROL 确认所有工具操作] <i>（可选，高级）</i></td> 
    <td> <p>此选项默认处于关闭状态。 如果希望同事在此运行期间自动批准支持的工具权限请求，请启用此选项。 工具可能会修改或删除数据。</p><p>有关详细信息，请参阅本文中的<a href="#confirm-all-tool-actions">确认所有工具操作</a>。</p> </td> 
   </tr> 
   <tr> 
-   <td>[！UICONTROL Include原始结果] <i>（可选，高级）</i></td> 
+   <td>[!UICONTROL Include原始结果] <i>（可选，高级）</i></td> 
    <td> <p>此选项默认处于关闭状态。 如果您希望模块在输出中包含完整的同事响应，请启用此选项。 响应可能包含敏感信息。</p> </td> 
   </tr> 
  </tbody> 
@@ -221,7 +221,7 @@ ht-degree: 5%
 * **映射的值：**&#x200B;如果映射值，请使用实例的确切HTTPS原点，而不使用路径、查询参数或尾随斜杠。
 * **不可用的实例：**&#x200B;无效实例或连接不再可用的实例会导致模块失败。 模块不会静默切换到其他实例。
 
-检查任务的状态时，使用与原始&#x200B;**[!UICONTROL 相同的连接和相同的Workfront实例。运行提示]**&#x200B;执行。 将&#x200B;**[!UICONTROL 的**[!UICONTROL  Workfront实例URL ]**输出与**[!UICONTROL &#x200B;任务ID ]**一起映射到**[!UICONTROL &#x200B;获取执行状态&#x200B;]**，并运行提示]**。
+检查任务的状态时，使用与原始&#x200B;**[!UICONTROL 相同的连接和相同的Workfront实例。运行提示]**&#x200B;执行。 将&#x200B;**[!UICONTROL 的**&#x200B;[!UICONTROL &#x200B; Workfront实例URL &#x200B;]&#x200B;**输出与**&#x200B;[!UICONTROL &#x200B;任务ID &#x200B;]&#x200B;**一起映射到**&#x200B;[!UICONTROL &#x200B;获取执行状态&#x200B;]&#x200B;**，并运行提示]**。
 
 
 ## 模块输出
@@ -233,40 +233,40 @@ ht-degree: 5%
  <col> 
  <tbody> 
   <tr> 
-   <td role="rowheader">[！UICONTROL任务ID]</td> 
-   <td> <p>标识任务。 当同事提供即时答案而不创建任务时，此项为空。 将此值与<b>[！UICONTROL Get Execution Status]</b>一起使用。</p> </td> 
+   <td role="rowheader">[!UICONTROL 任务ID]</td> 
+   <td> <p>标识任务。 当同事提供即时答案而不创建任务时，此项为空。 将此值与<b>[!UICONTROL Get Execution Status]</b>一起使用。</p> </td> 
   </tr> 
   <tr> 
-   <td role="rowheader">[！UICONTROL上下文ID]</td> 
+   <td role="rowheader">[!UICONTROL 上下文ID]</td> 
    <td> <p>标识对话。 它不是继续对话的输入。</p><p>有关详细信息，请参阅本文中的<a href="#use-previous-answers">使用以前的答案</a>。</p> </td> 
   </tr> 
   <tr> 
-   <td role="rowheader">[！UICONTROL Workfront实例URL]</td> 
-   <td> <p>模块使用的Workfront实例的URL。 将其映射到<b>[！UICONTROL Get Execution Status]</b>以针对同一实例检查任务。</p><p>有关详细信息，请参阅本文中的<a href="#workfront-instance">Workfront实例</a>。</p> </td> 
+   <td role="rowheader">[!UICONTROL Workfront实例URL]</td> 
+   <td> <p>模块使用的Workfront实例的URL。 将其映射到<b>[!UICONTROL Get Execution Status]</b>以针对同一实例检查任务。</p><p>有关详细信息，请参阅本文中的<a href="#workfront-instance">Workfront实例</a>。</p> </td> 
   </tr> 
   <tr> 
    <td role="rowheader">[!UICONTROL 状态]</td> 
    <td> <p>当前任务状态。 请参阅本文中的<a href="#task-states" class="MCXref xref">任务状态</a>。</p> </td> 
   </tr> 
   <tr> 
-   <td role="rowheader">[！UICONTROL已完成]</td> 
+   <td role="rowheader">[!UICONTROL 已完成]</td> 
    <td> <p>当任务完成或同事提供即时答案时为True。</p> </td> 
   </tr> 
   <tr> 
-   <td role="rowheader">[！UICONTROL需要注意]</td> 
+   <td role="rowheader">[!UICONTROL 需要注意]</td> 
    <td> <p>当同事需要输入或授权时为True。</p><p>有关详细信息，请参阅本文中的<a href="#requests-that-need-attention">需要注意的请求</a>。</p> </td> 
   </tr> 
   <tr> 
-   <td role="rowheader">[！UICONTROL最终助理文本]</td> 
+   <td role="rowheader">[!UICONTROL 最终助理文本]</td> 
    <td> <p>任务完成时的最终答案。 当任务处于待处理状态或需要注意时，此项为空。 已完成的响应也可能没有应答文本。</p> </td> 
   </tr> 
   <tr> 
-   <td role="rowheader">[！UICONTROL文本构件（可能包括中间文本）]</td> 
+   <td role="rowheader">[!UICONTROL 文本构件（可能包括中间文本）]</td> 
    <td> <p>工作期间返回的文本。 每个项目都可以包括工件ID、名称和文本。 这些项目不一定是最终答案。</p> </td> 
   </tr> 
   <tr> 
-   <td role="rowheader">[！UICONTROL原始结果（选择加入）]</td> 
-   <td> <p>完整响应。 仅当<b>[！UICONTROL Include Raw result]</b>处于打开状态时，才会包含此项。</p> </td> 
+   <td role="rowheader">[!UICONTROL 原始结果（选择加入）]</td> 
+   <td> <p>完整响应。 仅当<b>[!UICONTROL Include Raw result]</b>处于打开状态时，才会包含此项。</p> </td> 
   </tr> 
  </tbody> 
 </table>
@@ -297,15 +297,15 @@ ht-degree: 5%
  <tbody> 
   <tr> 
    <td role="rowheader"><code>submitted</code>, <code>working</code></td> 
-   <td> <p>任务待处理。 <b>[！UICONTROL已完成]</b>为false。 <b>[！UICONTROL运行提示]</b>在等待时继续等待。 否则，请保存任务ID并稍后检查。</p> </td> 
+   <td> <p>任务待处理。 <b>[!UICONTROL 已完成]</b>为false。 <b>[!UICONTROL 运行提示]</b>在等待时继续等待。 否则，请保存任务ID并稍后检查。</p> </td> 
   </tr> 
   <tr> 
    <td role="rowheader"><code>completed</code></td> 
-   <td> <p><b>[！UICONTROL已完成]</b>为true。 查看<b>[！UICONTROL最终助理文本]</b>和预期的结果。</p> </td> 
+   <td> <p><b>[!UICONTROL 已完成]</b>为true。 查看<b>[!UICONTROL 最终助理文本]</b>和预期的结果。</p> </td> 
   </tr> 
   <tr> 
    <td role="rowheader"><code>input-required</code>, <code>auth-required</code></td> 
-   <td> <p>这个任务需要注意。 <b>[！UICONTROL已完成]</b>为false，<b>[！UICONTROL需要注意]</b>为true。 等待停止。 将结果传送给人工审核。</p> </td> 
+   <td> <p>这个任务需要注意。 <b>[!UICONTROL 已完成]</b>为false，<b>[!UICONTROL 需要注意]</b>为true。 等待停止。 将结果传送给人工审核。</p> </td> 
   </tr> 
   <tr> 
    <td role="rowheader"><code>failed</code>, <code>canceled</code>, <code>rejected</code></td> 
@@ -381,7 +381,7 @@ ht-degree: 5%
   </tr> 
   <tr> 
    <td role="rowheader">状态检查失败</td> 
-   <td> <p>如果错误包括已接受的任务ID，请使用<b>[！UICONTROL Get Execution Status]</b>调查该任务。 不要自动重新启动提示。</p> </td> 
+   <td> <p>如果错误包括已接受的任务ID，请使用<b>[!UICONTROL Get Execution Status]</b>调查该任务。 不要自动重新启动提示。</p> </td> 
   </tr> 
   <tr> 
    <td role="rowheader">运行提示超时或失去响应</td> 
