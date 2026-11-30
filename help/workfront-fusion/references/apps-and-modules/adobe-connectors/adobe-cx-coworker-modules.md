@@ -9,10 +9,10 @@ product_v2:
 feature_v2:
   - id: c3a155b4-a54b-4a82-a3d2-c8f0f971673e
     internal-label: Workfront Fusion
-source-git-commit: dbe4560cea79834a0d967cbaf6b98772d8ee09ce
+source-git-commit: 8b2069549b54c6d5fe4f985688df4574da80cb1e
 workflow-type: tm+mt
-source-wordcount: '2153'
-ht-degree: 6%
+source-wordcount: '2447'
+ht-degree: 5%
 ---
 # Adobe CX Enterprise Coworker模块
 
@@ -138,6 +138,10 @@ ht-degree: 6%
    <td>[!UICONTROL 任务ID]</td> 
    <td> <p>映射<b>[!UICONTROL 返回的任务ID运行提示]</b>。 与返回的内容完全相同，保留为文本。</p> </td> 
   </tr> 
+  <tr> 
+   <td>[!UICONTROL Workfront实例] <i>（可选，高级）</i></td> 
+   <td> <p>Select与您在原始<b>[!UICONTROL 中用于运行提示]</b>执行或映射该执行的<b>[!UICONTROL Workfront实例URL]</b>输出的Workfront实例相同。</p><p>有关详细信息，请参阅本文中的<a href="#workfront-instance">Workfront实例</a>。</p> </td> 
+  </tr> 
  </tbody> 
 </table>
 
@@ -158,6 +162,10 @@ ht-degree: 6%
   <tr> 
    <td>[!UICONTROL 用户提示]</td> 
    <td> <p>输入您的说明。 您可以使用早期模块中的多行并映射信息。</p> </td> 
+  </tr> 
+  <tr> 
+   <td>[!UICONTROL Workfront实例] <i>（可选，高级）</i></td> 
+   <td> <p>Select您希望同事使用的Workfront实例。 将此字段留空将使用同事的默认上下文。</p><p>有关详细信息，请参阅本文中的<a href="#workfront-instance">Workfront实例</a>。</p> </td> 
   </tr> 
   <tr> 
    <td>[!UICONTROL 等待完成] <i>（可选，高级）</i></td> 
@@ -204,6 +212,18 @@ ht-degree: 6%
 * 限制、重播请求、登录、问题和其他审批需要手动审查。
 
 
+#### Workfront实例
+
+通过&#x200B;**[!UICONTROL Workfront实例]**&#x200B;字段，您可以选择Workfront环境同事使用的实例，包括对您的连接可用的生产实例或预览实例。 该字段是&#x200B;**[!UICONTROL 运行提示]**&#x200B;和&#x200B;**[!UICONTROL 获取执行状态]**&#x200B;中的可选高级设置。
+
+* **可用实例：**&#x200B;列表是从所选连接的Adobe配置文件加载的。 每个标签都会显示实例名称以及环境（预览、生产或中心）（如果提供）。
+* **空字段：**&#x200B;如果将该字段留空，Co-worker将使用其默认上下文。
+* **映射的值：**&#x200B;如果映射值，请使用实例的确切HTTPS原点，而不使用路径、查询参数或尾随斜杠。
+* **不可用的实例：**&#x200B;无效实例或连接不再可用的实例会导致模块失败。 模块不会静默切换到其他实例。
+
+检查任务的状态时，使用与原始&#x200B;**[!UICONTROL 相同的连接和相同的Workfront实例。运行提示]**&#x200B;执行。 将&#x200B;**[!UICONTROL 的**&#x200B;[!UICONTROL &#x200B; Workfront实例URL &#x200B;]&#x200B;**输出与**&#x200B;[!UICONTROL &#x200B;任务ID &#x200B;]&#x200B;**一起映射到**&#x200B;[!UICONTROL &#x200B;获取执行状态&#x200B;]&#x200B;**，并运行提示]**。
+
+
 ## 模块输出
 
 两个模块均会在完成时返回以下信息，并且不会出现错误。
@@ -219,6 +239,10 @@ ht-degree: 6%
   <tr> 
    <td role="rowheader">[!UICONTROL 上下文ID]</td> 
    <td> <p>标识对话。 它不是继续对话的输入。</p><p>有关详细信息，请参阅本文中的<a href="#use-previous-answers">使用以前的答案</a>。</p> </td> 
+  </tr> 
+  <tr> 
+   <td role="rowheader">[!UICONTROL Workfront实例URL]</td> 
+   <td> <p>模块使用的Workfront实例的URL。 将其映射到<b>[!UICONTROL Get Execution Status]</b>以针对同一实例检查任务。</p><p>有关详细信息，请参阅本文中的<a href="#workfront-instance">Workfront实例</a>。</p> </td> 
   </tr> 
   <tr> 
    <td role="rowheader">[!UICONTROL 状态]</td> 
@@ -373,5 +397,3 @@ ht-degree: 6%
   </tr> 
  </tbody> 
 </table>
-
-<!-- BECKY CHECK ME: Confirm the exact module and field labels in the UI (Run a Prompt, Get Execution Status, User prompt, Wait for completion, Include raw result, Task ID, and the output item names). Also confirm that the module is listed under "Adobe CX Enterprise Coworker" in the app picker. -->
