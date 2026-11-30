@@ -11,9 +11,9 @@ product_v2:
 feature_v2:
   - id: c3a155b4-a54b-4a82-a3d2-c8f0f971673e
     internal-label: Workfront Fusion
-source-git-commit: 628fb65a2bd3aa7ed434cde26a55077d176f67f6
+source-git-commit: e132d1a8d365295c887520dfd1243773dcf61263
 workflow-type: tm+mt
-source-wordcount: '1334'
+source-wordcount: '1397'
 ht-degree: 2%
 ---
 # 查看组织的分析仪表板
@@ -71,6 +71,10 @@ Fusion Insights仪表板允许您快速查看哪些场景运行得最多、发�
 此图表允许您查看组织中使用的操作数。 您可以选择特定的团队或方案，并查看上周、月或年中的操作。
 * **按操作排名最前的方案**
 此图表允许您查看哪些方案使用最多的操作。 您可以选择特定团队，或查看过去1天、1周或1个月的数据。
+* 按连接器的&#x200B;**操作**
+此圆环图显示在所选时段内哪些连接器运行了组织的大部分操作。 前8个连接器单独列出，其余连接器分组为**其他**。
+
+  要查看连接器的详细信息，请将鼠标悬停在图表中的连接器部分上。 窗口显示连接器的名称、操作数及其在总操作中的份额。
 
 <!--
 
