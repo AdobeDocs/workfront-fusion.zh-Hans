@@ -14,9 +14,9 @@ feature_v2:
 topic_v2:
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: 818b14eb26bab6d81f95daf1c8c7ee831402c879
+source-git-commit: d0ff8957e8fa6f1871debc7da17255f206918251
 workflow-type: tm+mt
-source-wordcount: '2675'
+source-wordcount: '2703'
 ht-degree: 22%
 ---
 # Jira 模块
@@ -140,7 +140,7 @@ Jira连接器可用于Jira云和Jira数据服务器。
     <tbody> 
      <tr> 
       <td role="rowheader"> <p>连接类型</p> </td> 
-      <td> <p>选择<b>OAuth 2</b>。</p> </td> 
+      <td> <p>Select <b>OAuth 2</b>。</p> </td> 
      </tr> 
      <tr> 
       <td role="rowheader"> <p>连接名称</p> </td> 
@@ -152,7 +152,7 @@ Jira连接器可用于Jira云和Jira数据服务器。
      </tr>
      <tr>
       <td role="rowheader">Jira帐户类型</td>
-       <td>选择您是连接到Jira云还是Jira数据中心。</td>
+       <td>Select（无论您是连接到Jira Cloud还是Jira数据中心）。</td>
      </tr>
      <tr> 
       <td role="rowheader">客户端 ID</td> 
@@ -168,7 +168,7 @@ Jira连接器可用于Jira云和Jira数据服务器。
      </tr> 
      <tr> 
       <td role="rowheader">API 版本</td> 
-      <td>选择您希望此连接连接到的Jira API版本。</td> 
+      <td>Select您希望此连接连接到的Jira API版本。</td> 
      </tr> 
     </tbody> 
    </table>
@@ -187,6 +187,7 @@ Jira连接器可用于Jira云和Jira数据服务器。
 >[!IMPORTANT]
 >
 > 要创建与Jira云的基本连接，您必须具有Jira API令牌。
+>Jira令牌&#x200B;**必须**&#x200B;至少具有`read:jira-user`作用域才能创建连接。
 >有关获取Jira API令牌的说明，请参阅Atlassian文档中的[管理Atlassian帐户的API令牌](https://support.atlassian.com/atlassian-account/docs/manage-api-tokens-for-your-atlassian-account)。
 
 
@@ -199,7 +200,7 @@ Jira连接器可用于Jira云和Jira数据服务器。
     <tbody> 
      <tr> 
       <td role="rowheader"> <p>连接类型</p> </td> 
-      <td> <p>为此连接选择<b>基本</b>。</p></td>
+      <td> <p>此连接的Select <b>Basic</b>。</p></td>
      </tr> 
      <tr> 
       <td role="rowheader"> <p>连接名称</p> </td> 
@@ -211,7 +212,7 @@ Jira连接器可用于Jira云和Jira数据服务器。
      </tr>
      <tr>
       <td role="rowheader">Jira帐户类型</td>
-       <td>选择您是连接到Jira云还是Jira数据中心。</td>
+       <td>Select（无论您是连接到Jira Cloud还是Jira数据中心）。</td>
      </tr>
      <tr> 
       <td role="rowheader">电子邮件</td> 
@@ -223,7 +224,7 @@ Jira连接器可用于Jira云和Jira数据服务器。
      </tr> 
      <tr> 
       <td role="rowheader">API 版本</td> 
-      <td>选择您希望此连接连接到的Jira API版本。</td> 
+      <td>Select您希望此连接连接到的Jira API版本。</td> 
      </tr> 
     </tbody> 
    </table>
@@ -247,7 +248,7 @@ Jira连接器可用于Jira云和Jira数据服务器。
     <tbody> 
      <tr> 
       <td role="rowheader"> <p>连接类型</p> </td> 
-      <td> <p>为此连接选择<b>基本</b>。</p></td>
+      <td> <p>此连接的Select <b>Basic</b>。</p></td>
      </tr> 
      <tr> 
       <td role="rowheader"> <p>连接名称</p> </td> 
@@ -259,7 +260,7 @@ Jira连接器可用于Jira云和Jira数据服务器。
      </tr>
      <tr>
       <td role="rowheader">Jira帐户类型</td>
-       <td>选择您是连接到Jira云还是Jira数据中心。</td>
+       <td>Select（无论您是连接到Jira Cloud还是Jira数据中心）。</td>
      </tr>
      <tr> 
       <td role="rowheader">PAT（个人访问令牌）</td> 
@@ -267,7 +268,7 @@ Jira连接器可用于Jira云和Jira数据服务器。
      </tr> 
      <tr> 
       <td role="rowheader">API 版本</td> 
-      <td>选择您希望此连接连接到的Jira API版本。</td> 
+      <td>Select您希望此连接连接到的Jira API版本。</td> 
      </tr> 
     </tbody> 
    </table>
@@ -303,13 +304,18 @@ Jira连接器可用于Jira云和Jira数据服务器。
 
 此选项用于通过API令牌进行身份验证的Jira服务帐户。 在&#x200B;**连接类型**&#x200B;字段中，选择&#x200B;**服务帐户API令牌**。
 
+>[!IMPORTANT]
+>
+>Jira令牌&#x200B;**必须**&#x200B;至少具有`read:jira-user`作用域才能创建连接。
+
+
 1. 在任何Jira模块中，单击&#x200B;**连接**&#x200B;字段旁边的&#x200B;**添加**。
 1. 在&#x200B;**连接类型**&#x200B;字段中，选择&#x200B;**服务帐户API令牌**。
 1. 输入&#x200B;**连接名称**。
 1. 输入Jira实例的&#x200B;**服务URL**。
-1. 选择适当的&#x200B;**Jira帐户类型**。
+1. Select相应的&#x200B;**Jira帐户类型**。
 1. 输入Jira服务帐户的API令牌。
-1. 选择您希望此连接使用的&#x200B;**API版本**。
+1. Select您希望此连接使用的&#x200B;**API版本**。
 1. 单击&#x200B;**继续**&#x200B;以创建连接并返回模块。
 
 ### 创建与Jira的服务帐户OAuth2连接
@@ -320,10 +326,10 @@ Jira连接器可用于Jira云和Jira数据服务器。
 1. 在&#x200B;**连接类型**&#x200B;字段中，选择&#x200B;**服务帐户OAuth 2**。
 1. 输入&#x200B;**连接名称**。
 1. 输入Jira实例的&#x200B;**服务URL**。
-1. 选择适当的&#x200B;**Jira帐户类型**。
+1. Select相应的&#x200B;**Jira帐户类型**。
 1. 输入与服务帐户关联的Jira OAuth 2应用程序的&#x200B;**客户端ID**&#x200B;和&#x200B;**客户端密钥**。
 1. 或者，输入连接所需的任何&#x200B;**其他范围**。
-1. 选择您希望此连接使用的&#x200B;**API版本**。
+1. Select您希望此连接使用的&#x200B;**API版本**。
 1. 单击&#x200B;**继续**&#x200B;以创建连接并返回模块。
 
 ## Jira模块及其字段
@@ -350,12 +356,12 @@ Jira连接器可用于Jira云和Jira数据服务器。
  <tbody> 
   <tr> 
    <td role="rowheader">Webhook</td> 
-   <td> <p>选择要用于监视记录的webhook，或创建新的webhook。 </p> <p>要创建新的 Webhook：</p> 
+   <td> <p>Select要用于监视记录或创建新webhook的webhook。 </p> <p>要创建新的 Webhook：</p> 
     <ol> 
      <li>单击<strong>添加</strong></li> 
      <li>输入webhook的名称。</li> 
-     <li> 选择要用于webhook的连接。 <p>有关将Jira帐户连接到Workfront Fusion的说明，请参阅本文中的<a href="#connect-jira-software-to-workfront-fusion" class="MCXref xref" data-mc-variable-override="">将Jira连接到Workfront Fusion</a>。</p> </li> 
-     <li> <p>选择要软件监视的记录类型：</p> 
+     <li> Select要用于webhook的连接。 <p>有关将Jira帐户连接到Workfront Fusion的说明，请参阅本文中的<a href="#connect-jira-software-to-workfront-fusion" class="MCXref xref" data-mc-variable-override="">将Jira连接到Workfront Fusion</a>。</p> </li> 
+     <li> <p>Select您希望软件监视的记录类型：</p> 
       <ul> 
        <li>问题</li> 
        <li>注释 </li> 
@@ -364,7 +370,7 @@ Jira连接器可用于Jira云和Jira数据服务器。
        <li>Sprint</li> 
        <li>附件 </li> 
       </ul> </li> 
-     <li>选择一个或多个将触发此方案的事件类型。</li> 
+     <li>Select中将触发此方案的一个或多个事件类型。</li> 
      <li>输入此模块的Jira查询语言过滤器。<p>有关JQL的详细信息，请参阅Atlassian帮助网站上的<a href="https://www.atlassian.com/blog/jira-software/jql-the-most-flexible-way-to-search-jira-14#:~:text=JQLstandsforJiraQuery,projectmanagers%2Candbusinessusers.">JQL</a>。 </p></li>
      <li>单击<b>保存</b>以保存webhook。 
     </ol> </td> 
@@ -419,7 +425,7 @@ Jira连接器可用于Jira云和Jira数据服务器。
   </tr> 
   <tr> 
    <td role="rowheader">记录类型</td> 
-   <td> <p>选择要模块创建的记录类型。</p> 
+   <td> <p>Select您希望模块创建的记录类型。</p> 
     <ul> 
      <li>附件</li> 
      <li>注释</li> 
@@ -490,7 +496,7 @@ Jira连接器可用于Jira云和Jira数据服务器。
   </tr> 
   <tr> 
    <td role="rowheader">记录类型</td> 
-   <td> <p>选择要模块删除的记录类型。 </p> 
+   <td> <p>Select您希望模块删除的记录类型。 </p> 
     <ul> 
      <li>注释</li> 
      <li>问题</li> 
@@ -543,7 +549,7 @@ Jira连接器可用于Jira云和Jira数据服务器。
   </tr> 
   <tr> 
    <td role="rowheader">记录类型</td> 
-   <td> <p>选择您希望模块读取的Jira记录的类型。</p> 
+   <td> <p>Select您希望模块读取的Jira记录类型。</p> 
     <ul> 
      <li>附件</li> 
      <li>注释</li> 
@@ -559,7 +565,7 @@ Jira连接器可用于Jira云和Jira数据服务器。
   </tr> 
   <tr> 
    <td role="rowheader">输出</td> 
-   <td>选择要接收的输出。 根据在“记录类型”字段中选择的记录类型，输出选项可用。</td> 
+   <td>Select要接收的输出。 根据在“记录类型”字段中选择的记录类型，输出选项可用。</td> 
   </tr> 
   <tr> 
    <td role="rowheader">（记录类型）ID</td> 
@@ -582,7 +588,7 @@ Jira连接器可用于Jira云和Jira数据服务器。
   </tr> 
   <tr> 
    <td role="rowheader">记录类型</td> 
-   <td> <p>选择您希望模块更新的记录类型。 选择记录类型后，该记录类型特有的其他字段将显示在模块中。</p> 
+   <td> <p>Select您希望模块更新的记录类型。 选择记录类型后，该记录类型特有的其他字段将显示在模块中。</p> 
     <ul> 
      <li>注释</li> 
      <li>问题</li> 
@@ -641,7 +647,7 @@ Jira连接器可用于Jira云和Jira数据服务器。
   </tr> 
   <tr> 
    <td role="rowheader">记录类型</td> 
-   <td> <p>选择要模块搜索的记录类型。 选择记录类型后，该记录类型特有的其他字段将显示在模块中。</p> 
+   <td> <p>Select您希望模块搜索的记录类型。 选择记录类型后，该记录类型特有的其他字段将显示在模块中。</p> 
     <ul> 
      <li>问题</li> 
      <li>项目</li> 
