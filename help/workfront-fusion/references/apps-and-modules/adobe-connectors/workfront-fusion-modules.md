@@ -9,10 +9,10 @@ product_v2:
 feature_v2:
   - id: c3a155b4-a54b-4a82-a3d2-c8f0f971673e
     internal-label: Workfront Fusion
-source-git-commit: 06b6c3b3a37d2b66eae61951ffc0aaf558d1b180
+source-git-commit: 402f620bfda24f5fbda4d53a4e00e9d3cc3d2d70
 workflow-type: tm+mt
-source-wordcount: '1806'
-ht-degree: 17%
+source-wordcount: '1843'
+ht-degree: 16%
 ---
 # Workfront Fusion模块
 
@@ -120,7 +120,7 @@ ht-degree: 17%
   </tr> 
   <tr> 
    <td role="rowheader">观看</td> 
-   <td>Select您希望模块关注的更改类型。</td> 
+   <td><p>Select您希望模块关注的更改类型：</p><ul><li><b>仅限新记录</b>：创建记录时启动方案。</li><li><b>仅更新记录</b>：更新现有记录时启动方案。</li><li><b>新记录和更新的记录</b>：在创建或更新记录时启动方案。</li></ul></td> 
   </tr> 
   <tr> 
    <td role="rowheader">记录类型</td> 
@@ -168,7 +168,7 @@ ht-degree: 17%
   </tr> 
   <tr> 
    <td role="rowheader">记录类型</td> 
-   <td> 选择要克隆的记录类型。 </td> 
+   <td> Select要克隆的记录类型。 </td> 
   </tr> 
   <tr> 
    <td role="rowheader">场景ID/挂接ID/数据结构ID</td> 
@@ -222,7 +222,7 @@ ht-degree: 17%
   </tr> 
   <tr> 
    <td role="rowheader">记录类型</td> 
-   <td> 选择要删除的记录类型。 </td> 
+   <td> Select要删除的记录类型。 </td> 
   </tr> 
   <tr> 
    <td role="rowheader">其他字段</td> 
@@ -245,11 +245,11 @@ ht-degree: 17%
   </tr> 
   <tr> 
    <td role="rowheader">记录类型</td> 
-   <td>选择要返回列表的记录类型。</td> 
+   <td>Select要返回列表的记录的类型。</td> 
   </tr> 
   <tr> 
    <td role="rowheader">字段</td> 
-   <td>选择要包含在结果中的任何字段。</td> 
+   <td>Select要包含在结果中的任何字段。</td> 
   </tr> 
   <tr> 
    <td role="rowheader">属性</td> 
@@ -265,11 +265,11 @@ ht-degree: 17%
   </tr> 
   <tr> 
    <td role="rowheader">排序方式</td> 
-   <td>选择要作为结果排序依据的字段。</td> 
+   <td>Select要作为结果排序依据的字段。</td> 
   </tr> 
   <tr> 
    <td role="rowheader">方向</td> 
-   <td>选择要按升序或降序排序结果。</td> 
+   <td>Select是要将结果按升序或降序排序。</td> 
   </tr> 
  </tbody> 
 </table>
@@ -363,7 +363,7 @@ ht-degree: 17%
   </tr> 
   <tr> 
    <td role="rowheader">方向</td> 
-   <td>选择要按升序或降序排序结果。</td> 
+   <td>Select是要将结果按升序或降序排序。</td> 
   </tr> 
  </tbody> 
 </table>
@@ -449,11 +449,11 @@ ht-degree: 17%
   </tr> 
   <tr> 
    <td role="rowheader">记录类型</td> 
-   <td>选择要检查从属项的记录类型。</td> 
+   <td>Select要检查依赖项的记录类型。</td> 
   </tr> 
   <tr> 
    <td role="rowheader">种类</td> 
-   <td>选择要检查的依赖项种类……</td> 
+   <td>Select是您要检查的依赖项类型……</td> 
   </tr> 
   <tr> 
    <td role="rowheader">ID</td> 
@@ -492,11 +492,11 @@ ht-degree: 17%
   </tr> 
   <tr> 
    <td role="rowheader">排序方式</td> 
-   <td>选择要作为结果排序依据的字段。</td> 
+   <td>Select要作为结果排序依据的字段。</td> 
   </tr> 
   <tr> 
    <td role="rowheader">方向</td> 
-   <td>选择要按升序或降序排序结果。</td> 
+   <td>Select是要将结果按升序或降序排序。</td> 
   </tr> 
  </tbody> 
 </table>
