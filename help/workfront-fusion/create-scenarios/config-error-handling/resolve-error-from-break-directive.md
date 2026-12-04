@@ -11,9 +11,9 @@ product_v2:
 feature_v2:
   - id: c3a155b4-a54b-4a82-a3d2-c8f0f971673e
     internal-label: Workfront Fusion
-source-git-commit: 850372a59529141a31a1a55035c55a3e506e69fb
+source-git-commit: 725330f56308ddaff6f7f7587b318f72a9ae1a20
 workflow-type: tm+mt
-source-wordcount: '516'
+source-wordcount: '517'
 ht-degree: 20%
 ---
 # 解决由 Break 指令处理的错误
@@ -58,7 +58,7 @@ ht-degree: 20%
 您还可以将方案配置为通过重新执行方案来自动处理不完整的执行。 要配置模块以处理未完成的执行，请执行以下操作：
 
 1. 单击左侧面板中的&#x200B;**[!UICONTROL 方案]**&#x200B;选项卡。
-1. 选择要添加解决方法的方案。
+1. Select是要添加解决方法的方案。
 1. 单击方案上的任意位置以进入方案编辑器。
 1. 单击&#x200B;**流量控制**&#x200B;图标![流量控制](assets/flow-control-icon.png)并选择&#x200B;**中断**。
 1. 在Break模块内，启用&#x200B;[!UICONTROL **自动完成执行**]&#x200B;选项。
@@ -82,4 +82,4 @@ ht-degree: 20%
 
 ## 资源
 
-有关详细信息，请参阅配置场景设置一文中的[允许存储不完整的执行](/help/workfront-fusion/create-scenarios/config-scenarios-settings/configure-scenario-settings.md#allow-storing-incomplete-executions)。
+有关详细信息，请参阅配置场景设置一文中的[允许存储不完整的执行](/help/workfront-fusion/create-scenarios/config-scenarios-settings/configure-scenario-settings.md#allow-storing-of-incomplete-executions)。
