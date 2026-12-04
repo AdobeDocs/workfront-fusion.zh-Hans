@@ -23,10 +23,10 @@ topic_v2:
     internal-label: Metadata
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: 01689332f97c15b317e686d11a27cb4dc7e2e8bd
+source-git-commit: 21dd35cc2e766e508763ad8cc784803d9b6a4f8f
 workflow-type: tm+mt
-source-wordcount: '3825'
-ht-degree: 99%
+source-wordcount: '4406'
+ht-degree: 87%
 ---
 # Adobe Experience Manager Assets 模块
 
@@ -79,7 +79,7 @@ ht-degree: 99%
 * 要使用这些模块，您必须拥有 Adobe Experience Manager Assets 帐户。
 * 您必须在 Adobe Developer Console 中设置服务器到服务器流程。
 
-  有关在 Adobe Developer Console 中设置服务器到服务器流程的说明，请参阅[为服务器端 API 生成访问令牌](https://experienceleague.adobe.com/docs/experience-manager-cloud-service/content/implementing/developing/generating-access-tokens-for-server-side-apis.html?lang=zh-Hans#the-server-to-server-flow)。
+  有关在 Adobe Developer Console 中设置服务器到服务器流程的说明，请参阅[为服务器端 API 生成访问令牌](https://experienceleague.adobe.com/docs/experience-manager-cloud-service/content/implementing/developing/generating-access-tokens-for-server-side-apis.html#the-server-to-server-flow)。
 * 您的 Adobe Experience Manager 技术帐户必须具备写入权限。
 
   有关为 Adobe Experience Manager 技术帐户添加写入权限的说明，请参阅 Adobe Experience Manager 文档中的[服务凭据](https://experienceleague.adobe.com/zh-hans/docs/experience-manager-learn/getting-started-with-aem-headless/authentication/service-credentials)。
@@ -111,15 +111,21 @@ Adobe Experience Manager Assets 连接器使用以下内容：
 
      此配置需要来自 Adobe Admin Console 的信息。
 
-   * **AEM Assets Basic (Adobe Managed Services)**
+   * **AEM Assets Basic**
 
-     此配置需要用户名和密码。
+     此配置适用于Adobe Managed Services，需要用户名和密码。
+
+   * **AEM Assets服务器到服务器**
+
+     此配置需要来自AEM Developer Console的OAuth服务器到服务器凭据。
 
 3. 根据所创建的连接类型填写相应字段。
 
    如需配置 AEM Assets as a Cloud Service，请参阅[配置 AEM Assets as a Cloud Service 的连接](#configure-the-connection-for-aem-assets-as-a-cloud-service)。
 
-   对于 AEM Assets Basic (Adobe Managed Services)，请参阅[配置 AEM Assets Basic 的连接](#configure-the-connection-for-aemassets-basic-adobe-managed-services)。
+   对于AEM Assets Basic，请参阅[配置AEM Assets Basic的连接](#configure-the-connection-for-aemassets-basic-adobe-managed-services)。
+
+   对于AEM Assets服务器到服务器，请参阅[配置AEM Assets服务器到服务器的连接](#configure-the-connection-for-aem-assets-server-to-server)。
 
 4. 点击&#x200B;**继续**&#x200B;保存连接并返回模块。
 
@@ -130,7 +136,7 @@ Adobe Experience Manager Assets 连接器使用以下内容：
 >
 >* 这些字段所需的信息是在 Adobe Developer Console 设置服务器到服务器流程时生成的。 您可以在该设置流程生成的服务凭据 JSON 文件中找到这些值。
 >
->   有关在 Adobe Developer Console 上设置服务器到服务器流程的说明，请参阅[为服务器端 API 生成访问令牌](https://experienceleague.adobe.com/docs/experience-manager-cloud-service/content/implementing/developing/generating-access-tokens-for-server-side-apis.html?lang=zh-Hans#the-server-to-server-flow)。
+>   有关在 Adobe Developer Console 上设置服务器到服务器流程的说明，请参阅[为服务器端 API 生成访问令牌](https://experienceleague.adobe.com/docs/experience-manager-cloud-service/content/implementing/developing/generating-access-tokens-for-server-side-apis.html#the-server-to-server-flow)。
 >
 >* 您的 Adobe Experience Manager 技术帐户必须具备写入权限。
 >
@@ -187,6 +193,10 @@ Adobe Experience Manager Assets 连接器使用以下内容：
                   <td role="rowheader">身份验证 URL</td>
                   <td>输入此帐户的身份验证 URL。</td>
               </tr>
+              <tr>
+                  <td role="rowheader">受信任的CA证书(PEM)</td>
+                  <td>可选。 单击<b>显示高级设置</b>以显示此字段。 如果您的Adobe Experience Manager服务器使用来自私有证书颁发机构的证书或自签名证书，请使用此项。 有关说明，请参阅<a href="#trusted-ca-certificate-pem">受信任的CA证书(PEM)</a>。</td>
+              </tr>
           </tbody>
       </table>
 
@@ -215,8 +225,101 @@ Adobe Experience Manager Assets 连接器使用以下内容：
                 <td role="rowheader">密码</td>
                 <td>输入此连接所使用的 AEM Assets 帐户密码。</td>
             </tr>
+            <tr>
+                <td role="rowheader">受信任的CA证书(PEM)</td>
+                <td>可选。 单击<b>显示高级设置</b>以显示此字段。 如果您的Adobe Experience Manager服务器使用来自私有证书颁发机构的证书或自签名证书，请使用此项。 有关说明，请参阅<a href="#trusted-ca-certificate-pem">受信任的CA证书(PEM)</a>。</td>
+            </tr>
         </tbody>
     </table>
+
+### 配置AEM Assets服务器到服务器的连接 {#configure-the-connection-for-aem-assets-server-to-server}
+
+可以在以下模块中使用服务器到服务器连接：
+
+* 完成上传
+* 复制文件夹或资源
+* 创建记录
+* 删除文件夹、资源或演绎版
+* 获取文件夹列表
+* 获取预签名存储
+* 启动上传
+* 移动文件夹或资源
+* 更新记录
+* 上传资源
+
+>[!NOTE]
+>
+>在模块中选择服务器到服务器连接不会授予其他AEM权限。 技术帐户仍需要访问相关环境、文件夹和操作。
+
+<table style="table-layout:auto"> 
+        <col/>
+        <col/>
+        <tbody>
+            <tr>
+                <td role="rowheader">连接名称</td>
+                <td>输入此连接的名称。</td>
+            </tr>
+            <tr>
+                <td role="rowheader">实例 URL（末尾不带斜杠）</td>
+                <td>输入您的 Adobe Experience Manager 实例的 URL。 请勿在 URL 末尾添加斜杠 <code>/</code>。</td>
+            </tr>
+            <tr>
+                <td role="rowheader">帐户详细信息填写选项</td>
+                <td>
+                    <p>Select您希望如何提供凭据：</p>
+                    <ul>
+                        <li><p><b>提供JSON</b>：将凭据粘贴为JSON。</p></li>
+                        <li><p><b>手动输入</b>：在其自己的字段中输入每个值。</p></li>
+                    </ul>
+                    <p>手动配置的现有连接将继续工作。</p>
+                </td>
+            </tr>
+            <tr>
+                <td role="rowheader">JSON 格式的技术帐户详细信息</td>
+                <td>
+                    <p>如果提供JSON，请粘贴在创建客户端密钥时从AEM Developer Console下载的OAuth服务器到服务器凭据。 Workfront Fusion接受原始JSON，或包装在<code>integration</code>对象中的JSON。</p>
+                    <p>JSON必须包含以下内容：</p>
+                    <ul>
+                        <li><p>IMS端点主机名</p></li>
+                        <li><p>OAuth范围</p></li>
+                        <li><p>技术帐户客户端ID</p></li>
+                        <li><p>客户端密钥值。 请使用值，而不是密码的ID。</p></li>
+                    </ul>
+                </td>
+            </tr>
+            <tr>
+                <td role="rowheader">客户端 ID</td>
+                <td>如果手动输入详细信息，请输入AEM Developer Console中的技术帐户客户端ID 。</td>
+            </tr>
+            <tr>
+                <td role="rowheader">客户端密钥</td>
+                <td>如果手动输入详细信息，请输入AEM Developer Console中的客户端密钥值。 输入值，而不是密码的ID。</td>
+            </tr>
+            <tr>
+                <td role="rowheader">范围</td>
+                <td>如果手动输入详细信息，请输入连接的OAuth范围。</td>
+            </tr>
+            <tr>
+                <td role="rowheader">受信任的CA证书(PEM)</td>
+                <td>可选。 单击<b>显示高级设置</b>以显示此字段。 如果您的Adobe Experience Manager服务器使用来自私有证书颁发机构的证书或自签名证书，请使用此项。 有关说明，请参阅<a href="#trusted-ca-certificate-pem">受信任的CA证书(PEM)</a>。</td>
+            </tr>
+        </tbody>
+    </table>
+
+### 受信任的CA证书(PEM) {#trusted-ca-certificate-pem}
+
+AEM Assets as a Cloud Service、AEM Assets Basic和AEM Assets服务器到服务器连接都有一个可选的高级字段&#x200B;**受信任的CA证书(PEM)**。 通过它，您可以信任私有证书颁发机构或自签名的AEM服务器证书。 如果您使用本地Adobe Experience Manager服务器，此功能会非常有用。
+
+要使用此字段，请执行以下操作：
+
+* 粘贴完整的公共PEM证书，包括其`BEGIN CERTIFICATE`和`END CERTIFICATE`行。
+* 要信任多个证书，如根CA和中间CA，请将它们粘贴到同一字段中。
+* 绝不提供私钥。
+* 如果您的服务器使用通常公开信任的证书，请将该字段留空。
+
+>[!NOTE]
+>
+>证书验证保持启用状态。 服务器证书必须有效、未过期，并与实例URL中的主机名匹配。 提供证书不会绕过网络列入允许列表、身份验证或AEM权限。
 
 
 ## Adobe Experience Manager Assets 模块及其字段
