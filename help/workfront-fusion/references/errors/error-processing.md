@@ -17,9 +17,9 @@ feature_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 01689332f97c15b317e686d11a27cb4dc7e2e8bd
+source-git-commit: 725330f56308ddaff6f7f7587b318f72a9ae1a20
 workflow-type: tm+mt
-source-wordcount: '1227'
+source-wordcount: '1228'
 ht-degree: 8%
 ---
 # 错误类型
@@ -71,7 +71,7 @@ Adobe Workfront Fusion可区分多种基本错误类型。 错误的类型决定
     有关未完成执行的详细信息，请参阅[查看并解决未完成的执行](/help/workfront-fusion/manage-scenarios/view-and-resolve-incomplete-executions.md)。
   * 如果禁用了此选项，则场景的执行将结束并返回错误，然后进入回滚阶段。 然后，Workfront Fusion会不断尝试以递增的时间间隔重新运行场景。 如果所有尝试都失败，Workfront Fusion将停用场景。
 
-  有关“允许存储未完成的执行”设置的详细信息，请参阅配置场景设置一文中的[允许存储未完成的执行](/help/workfront-fusion/create-scenarios/config-scenarios-settings/configure-scenario-settings.md#allow-storing-incomplete-executions)。
+  有关允许存储未完成的执行的设置的详细信息，请参阅配置场景设置一文中的[允许存储未完成的执行](/help/workfront-fusion/create-scenarios/config-scenarios-settings/configure-scenario-settings.md#allow-storing-of-incomplete-executions)。
 
 ### 增加时间间隔
 
