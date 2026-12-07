@@ -14,10 +14,10 @@ feature_v2:
 topic_v2:
   - id: c1579802-ddd4-4214-8a91-97b2066abe11
     internal-label: Troubleshooting
-source-git-commit: 01689332f97c15b317e686d11a27cb4dc7e2e8bd
+source-git-commit: e6c44343cd4939fde7be15aad396391a8667a426
 workflow-type: tm+mt
-source-wordcount: '616'
-ht-degree: 15%
+source-wordcount: '636'
+ht-degree: 14%
 ---
 # [!UICONTROL 迭代器]模块
 
@@ -57,6 +57,8 @@ ht-degree: 15%
 常规迭代器模块有一个字段[!UICONTROL 数组]字段。 此字段包含要转换或拆分为单独捆绑的数组。
 
 ![设置迭代器](assets/set-up-iterator.jpg)
+
+有关迭代器和聚合器如何影响方案速度的信息，请参阅加速方案一文中的[迭代器和聚合](/help/workfront-fusion/create-scenarios/plan-a-scenario/speed-up-scenarios.md#iterator-and-aggregator)。
 
 其它连接器可以包括该迭代器特定的迭代器模块。 它们包含一个Source模块字段，允许您选择输出要迭代的数组的模块。
 

@@ -11,9 +11,9 @@ product_v2:
 feature_v2:
   - id: c3a155b4-a54b-4a82-a3d2-c8f0f971673e
     internal-label: Workfront Fusion
-source-git-commit: 01689332f97c15b317e686d11a27cb4dc7e2e8bd
+source-git-commit: e6c44343cd4939fde7be15aad396391a8667a426
 workflow-type: tm+mt
-source-wordcount: '1744'
+source-wordcount: '1780'
 ht-degree: 8%
 ---
 # 将多个场景串联起来
@@ -33,6 +33,8 @@ ht-degree: 8%
 当父方案等待子方案返回数据时，该时间不计入父方案的超时。 例如，父方案会调用5个子方案，每个子方案需要10分钟才能运行，总共运行50分钟。 父方案本身中的模块需要15分钟才能运行。 即使已过65分钟（已超过40分钟的超时限制），父方案也不会超时。
 
 有关Fusion性能护栏（包括超时）的详细信息，请参阅[Fusion性能护栏](/help/workfront-fusion/references/scenarios/fusion-performance-guardrails.md)。
+
+有关使用链接方案加快处理速度的信息，包括启动、忘记和散开，请参阅“加速方案”一文中的[链接：等待或启动并忘记](/help/workfront-fusion/create-scenarios/plan-a-scenario/speed-up-scenarios.md#chain-wait-or-fire-and-forget)和[散开到子方案](/help/workfront-fusion/create-scenarios/plan-a-scenario/speed-up-scenarios.md#fan-out-to-child-scenarios)。
 
 有关配置链模块的说明，请参阅[链模块](/help/workfront-fusion/references/apps-and-modules/tools-and-transformers/chain-modules.md)。
 

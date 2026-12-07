@@ -11,9 +11,9 @@ product_v2:
 feature_v2:
   - id: c3a155b4-a54b-4a82-a3d2-c8f0f971673e
     internal-label: Workfront Fusion
-source-git-commit: 01689332f97c15b317e686d11a27cb4dc7e2e8bd
+source-git-commit: e6c44343cd4939fde7be15aad396391a8667a426
 workflow-type: tm+mt
-source-wordcount: '913'
+source-wordcount: '930'
 ht-degree: 10%
 ---
 # Chain 模块
@@ -98,11 +98,11 @@ ht-degree: 10%
 >
 > 在生产场景中配置此模块之前，请查看以下内容：
 >
-> * **如果禁用“触发并忘记”，则不要在此方案上启用提交触发器最后一个(CTL)**。 CTL将在暂停等待子响应时重试该方案，从而创建无限制的重试循环。
+> * **如果禁用“触发并忘记”，则不要在此方案上启用提交触发器**。 最后提交触发器将在暂停等待子响应时重试该方案，从而创建无限制的重试循环。
 > * **将此模块放在迭代器内时请务必小心。** 为大型迭代器中的每个项目调度子方案会创建大量平台负载。 考虑内嵌子方案的逻辑或在迭代器之外预先计算共享查找。
 > * **触发并忘记**&#x200B;意味着父级无法查看子级是否运行或成功。 仅在独立监视子级故障时使用。
 >
-> 有关完整的设计指南，请参阅[将多个方案链接在一起](https://experienceleague.adobe.com/zh-hans/docs/workfront-fusion/using/create-scenarios/plan-a-scenario/chain-scenarios)。
+> 有关完整的设计指南，请参阅[将多个方案链接在一起](https://experienceleague.adobe.com/en/docs/workfront-fusion/using/create-scenarios/plan-a-scenario/chain-scenarios)。
 
 >[!NOTE]
 >
@@ -122,6 +122,8 @@ ht-degree: 10%
 
 1. 在调用子方案模块中输入或映射要传递给子方案的信息。
 1. （视情况而定）如果希望父方案继续执行，而不等待子方案的响应，请启用&#x200B;**触发并忘记**&#x200B;选项。
+
+   有关详细信息，请参阅加速方案一文中的[链：等待或触发并忘记](/help/workfront-fusion/create-scenarios/plan-a-scenario/speed-up-scenarios.md#chain-wait-or-fire-and-forget)。
 1. 单击&#x200B;**确定**&#x200B;以保存模块。
 
 >[!NOTE]
