@@ -11,9 +11,9 @@ product_v2:
 feature_v2:
   - id: c3a155b4-a54b-4a82-a3d2-c8f0f971673e
     internal-label: Workfront Fusion
-source-git-commit: ddba13c9b0e8ad8eafd2bb4a44efcbd741f99a00
+source-git-commit: 1ad20e8fdb8f3c368426f57edb5bce7562e2ae8f
 workflow-type: tm+mt
-source-wordcount: '1505'
+source-wordcount: '1977'
 ht-degree: 2%
 ---
 # 查看组织的分析仪表板
@@ -63,10 +63,15 @@ Fusion Insights仪表板允许您快速查看哪些场景运行得最多、发�
 
 -->
 
-在Fusion Insights仪表板中，您可以看到以下量度。
+在Fusion Insights仪表板中，您可以看到以下区域中的量度。
+
+### 失败的执行日志
 
 * **失败的执行日志**
 此表列出了组织内执行的每个失败或警告场景，因此您可以在不离开仪表板的情况下查找并排除问题运行。
+
+### 运营
+
 * **组织操作**
 此图表允许您查看组织中使用的操作数。 您可以选择特定的团队或方案，并查看上周、月或年中的操作。
 * 按连接器的&#x200B;**操作**
@@ -74,13 +79,47 @@ Fusion Insights仪表板允许您快速查看哪些场景运行得最多、发�
 
   要查看连接器的详细信息，请将鼠标悬停在图表中的连接器部分上。 窗口显示连接器的名称、操作数及其在总操作中的份额。
 * 按团队列出的&#x200B;**操作**
-此排名列表显示了过去一周、一个月或一年中运营次数最多的团队，以及每个团队在总数中所占份额。 要按团队筛选其他构件，请单击团队。
+此排名列表显示了过去一周、一个月或一年中运营次数最多的团队，以及每个团队在总数中所占份额。 要按团队筛选其他构件，包括&#x200B;**Webhook队列**&#x200B;构件，请单击团队。
 * **按操作排名最前的方案**
 此图表允许您查看哪些方案使用最多的操作。 您可以选择特定团队，或查看过去1天、1周或1个月的数据。
+* **数据存储存储**
+此小组件显示您团队的数据存储是多么充足，以便您能够发现即将用完空间的存储。
+
+  * 小组件列出了选定团队的数据存储，最大的列在前，空的数据存储列在后。 每一行都显示存储名称。 要打开商店，请单击名称。
+  * 每个栏显示使用了商店自身容量中的多少，标记为`size / max size`。 此栏的颜色显示商店的满度：
+
+    * 蓝色：商店处于正常级别。
+    * 橙色，带有&#x200B;**[!UICONTROL 高]**&#x200B;徽章：商店的容量为其容量的50%或更多。
+    * 红色，带有&#x200B;**[!UICONTROL 接近限制]**&#x200B;徽章：存储占其容量的80%或更多。
+
+  * 该小组件的右上角显示了与团队的存储限制相比，团队已在其所有数据存储中分配了多少存储。 例如，“分配了70 MB的500 MB”。 如果团队没有限制，则小组件仅显示分配的数量，例如“分配的70 MB”。
+  * 该构件一次显示一个团队的数据存储。 要选择团队，请使用“资源”标题中的团队选取器。 当您单击&#x200B;**团队操作**&#x200B;小组件中的某个团队时，该团队也会在此小组件中处于选中状态。
+  * 当您滚动时，列表会加载更多数据存储。 如果团队没有数据存储，则小组件显示“还没有数据存储”。 如果小组件无法加载，则显示“无法加载数据存储存储”。 要更新构件，请单击&#x200B;**[!UICONTROL 刷新]**。
+
+  <!-- BECKY CHECK ME: The request refers to "the team picker in the Resources header", but this article does not describe a Resources section or header. Confirm the exact name and location of that header and picker in the live UI. Also confirm whether the Refresh button in the request is the widget's own Refresh button or the page-level Refresh button described under "Refresh the Insights dashboard", and whether "the top-right corner" is the top-right corner of the widget. -->
 
 >[!NOTE]
 >
 >在操作部分顶部选择的时间范围适用于该部分中的所有量度。
+
+### 资源
+
+>[!NOTE]
+>
+>构件一次显示一个团队的Webhook。 要选择团队，请使用“资源”标题中的团队选取器。 当您单击&#x200B;**团队操作**&#x200B;小组件中的某个团队时，该团队也会在此小组件中处于选中状态。
+
+* **Webhook队列**
+此构件显示哪些Webhook具有等待处理的事件，以便在事件延迟或丢失之前发现积压。
+
+  * 构件仅列出具有队列的Webhook，队列数排在前。 每一行都显示方案名称，并在其下显示webhook名称。 要打开方案或webhook，请单击名称。
+  * 每个栏显示队列占您组织限制的份额，标记为`queued / limit – percent`。 此栏的颜色显示队列的填充程度：
+
+    * 蓝色：队列处于正常级别。
+    * 橙色，带有&#x200B;**[!UICONTROL 高]**&#x200B;徽章：队列已达到限制的50%或更多。
+    * 红色，带有&#x200B;**[!UICONTROL 接近限制]**&#x200B;徽章：队列已达到限制的80%或更多。
+
+  * **[!UICONTROL 已禁用]**&#x200B;徽章表示事件正在等待，但没有处理它们。
+  * 列表会在您滚动时加载更多Web挂钩。 如果没有事件正在等待，则小组件显示“没有已排队的事件”。 如果构件无法加载，则显示“无法加载webhook队列”。
 
 <!--
 
@@ -165,7 +204,7 @@ Fusion Insights仪表板允许您快速查看哪些场景运行得最多、发�
 
 ## 刷新分析仪表板
 
-要重新加载每个小组件的数据，请单击&#x200B;**[!UICONTROL 自定义]**&#x200B;旁边的&#x200B;**[!UICONTROL 刷新]**。
+要重新加载每个小组件的数据，请单击&#x200B;**[!UICONTROL 自定义]**&#x200B;旁边的&#x200B;**[!UICONTROL 刷新]**&#x200B;图标![刷新图标](assets/refresh-icon.png)。
 
 * 每个构件都保留其筛选器。
 * 在所有小组件完成加载之前，**[!UICONTROL 刷新]**&#x200B;按钮会显示挂起状态。
