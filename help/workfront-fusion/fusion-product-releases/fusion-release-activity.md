@@ -23,16 +23,20 @@ feature_v2:
 subfeature_v2:
   - id: a29813d3-f0cc-4b60-9396-13b558370803
     internal-label: Product announcements
-source-git-commit: 68aa16c3b829de52b427aae747e44f3adb1fd6ae
+source-git-commit: d8a4d29bc8884fe565350cd270f87744e6764ecb
 workflow-type: tm+mt
-source-wordcount: '1701'
-ht-degree: 80%
+source-wordcount: '1712'
+ht-degree: 79%
 ---
 # Adobe Workfront Fusion 发行活动概述
 
 Adobe Workfront Fusion 可将您的应用程序和网络服务无缝连接，让您专注于新的任务，而无需重复执行相同的工作。
 
 ## 2026 年 Fusion 发行版本
+
+### 2026年12月
+
+* [Workfront Fusion发布活动： 2026年12月7日开始的周](/help/workfront-fusion/fusion-product-releases/fusion-releases-2026/fusion-2026-12-7.md)
 
 ### 2026 年 11 月
 
