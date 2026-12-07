@@ -3,9 +3,9 @@ user-guide-title: Adobe Workfront Fusion 文档
 breadcrumb-title: Adobe Workfront Fusion
 user-guide-description: 使用文档、教程和其他资源，了解如何在贵组织中实施和有效使用 Adobe Workfront Fusion。
 nudge: true
-source-git-commit: d8a4d29bc8884fe565350cd270f87744e6764ecb
+source-git-commit: b019326033b723009e641739eeecbab4ce70df57
 workflow-type: tm+mt
-source-wordcount: '2877'
+source-wordcount: '2880'
 ht-degree: 45%
 ---
 
@@ -266,6 +266,7 @@ ht-degree: 45%
   * 计划场景 {#plan-a-scenario}
     * [计划场景：文章索引](/help/workfront-fusion/create-scenarios/plan-a-scenario/plan-a-scenario-toc.md)
     * [将多个场景串联起来](/help/workfront-fusion/create-scenarios/plan-a-scenario/chain-scenarios.md)
+    * [加速场景](/help/workfront-fusion/create-scenarios/plan-a-scenario/speed-up-scenarios.md)
     * [场景规划常见问题解答](/help/workfront-fusion/create-scenarios/plan-a-scenario/faq.md)
     * [视频概述](/help/workfront-fusion/create-scenarios/plan-a-scenario/fusion-basics-videos.md)
     * [创建场景的工作流程](/help/workfront-fusion/create-scenarios/plan-a-scenario/create-a-scenario-workflow.md)

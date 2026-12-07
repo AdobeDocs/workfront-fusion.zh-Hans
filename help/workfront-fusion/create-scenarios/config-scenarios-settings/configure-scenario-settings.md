@@ -12,9 +12,9 @@ product_v2:
 feature_v2:
   - id: c3a155b4-a54b-4a82-a3d2-c8f0f971673e
     internal-label: Workfront Fusion
-source-git-commit: 725330f56308ddaff6f7f7587b318f72a9ae1a20
+source-git-commit: e6c44343cd4939fde7be15aad396391a8667a426
 workflow-type: tm+mt
-source-wordcount: '1950'
+source-wordcount: '2005'
 ht-degree: 4%
 ---
 # 配置场景设置
@@ -102,6 +102,8 @@ ht-degree: 4%
 >[!NOTE]
 >
 >在处理每个有效负载后，下次启动时将会出现自动处理延迟。
+
+连续处理将方案限制为一次一个工作人员，这会减慢其速度。 有关详细信息，请参阅加速方案一文中的[顺序处理](/help/workfront-fusion/create-scenarios/plan-a-scenario/speed-up-scenarios.md#sequential-processing)。
 
 **未完成的执行**：如果还启用了“未完成的执行”，则在执行场景期间发生错误时，场景将暂停。 随后会发生以下情况之一：
 
@@ -213,6 +215,8 @@ Workfront >观察记录模块中的最大周期数设置为`10`。
 有关此页面的详细信息，请参阅[方案详细信息](/help/workfront-fusion/get-started-with-fusion/navigate-fusion/scenario-details.md)。
 
 >[!ENDSHADEBOX]
+
+有关使用具有连续处理的最大周期数来控制方案运行速度的信息，请参阅加速方案一文中的[连续批处理](/help/workfront-fusion/create-scenarios/plan-a-scenario/speed-up-scenarios.md#sequential-batching)。
 
 ### 连续错误数
 

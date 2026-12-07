@@ -14,10 +14,10 @@ feature_v2:
 topic_v2:
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: 01689332f97c15b317e686d11a27cb4dc7e2e8bd
+source-git-commit: e6c44343cd4939fde7be15aad396391a8667a426
 workflow-type: tm+mt
-source-wordcount: '810'
-ht-degree: 11%
+source-wordcount: '834'
+ht-degree: 10%
 ---
 # [!UICONTROL 汇总]模块
 
@@ -101,6 +101,8 @@ ht-degree: 11%
 >
 >[!UICONTROL 聚合器]模块不输出源模块和[!UICONTROL 聚合器]模块之间模块生成的捆绑包。 流中位于[!UICONTROL 聚合]之后的模块无法访问这些包。 如果需要源模块和[!UICONTROL 聚合器]模块之间的模块输出的捆绑包中的任何数据，请确保在[!UICONTROL 聚合器]模块的设置中包含给定项（例如，在[!UICONTROL 数组聚合器]模块设置的[!UICONTROL 聚合字段]字段中）。
 
+
+有关聚合器如何减少场景调用次数的信息，请参阅加速场景一文中的[迭代器和聚合器](/help/workfront-fusion/create-scenarios/plan-a-scenario/speed-up-scenarios.md#iterator-and-aggregator)。
 
 ## 聚合器如何工作的示例场景
 

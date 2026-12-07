@@ -16,10 +16,10 @@ topic_v2:
     internal-label: Customer experience
   - id: c1579802-ddd4-4214-8a91-97b2066abe11
     internal-label: Troubleshooting
-source-git-commit: 01689332f97c15b317e686d11a27cb4dc7e2e8bd
+source-git-commit: e6c44343cd4939fde7be15aad396391a8667a426
 workflow-type: tm+mt
-source-wordcount: '1366'
-ht-degree: 8%
+source-wordcount: '1394'
+ht-degree: 7%
 ---
 # 创建和管理数据存储
 
@@ -40,6 +40,8 @@ ht-degree: 8%
 有关Workfront Fusion中数据存储的视频介绍，请参阅：
 
 * [数据存储](https://video.tv.adobe.com/v/3427029/){target=_blank}
+
+有关使用数据存储以公平顺序处理记录的示例，请参阅加速方案一文中的[数据存储中的公平队列](/help/workfront-fusion/create-scenarios/plan-a-scenario/speed-up-scenarios.md#fair-queue-in-a-data-store)。
 
 ## 访问权限要求
 
@@ -72,7 +74,7 @@ ht-degree: 8%
 
 ## 可用数据空间
 
-如果贵组织使用的是新的Workfront计划模型（Select、Prime和Ultimate包），则贵组织的计划会影响Fusion实例可用的数据存储的大小和数量。
+如果贵组织采用新的Workfront计划模型（Select、Prime和Ultimate包），则贵组织的计划会影响Fusion实例可用的数据存储的大小和数量。
 
 ### Ultimate计划
 
@@ -81,7 +83,7 @@ Ultimate包上的Fusion实例将接收：
 * 100 MB空间
 * 50个数据存储
 
-### 选择和Prime计划
+### Select和Prime计划
 
 Select或Prime包上的Fusion实例将接收：—>
 
@@ -127,7 +129,7 @@ Select或Prime包上的Fusion实例将接收：—>
       <td> <p>[!UICONTROL Data Structure]</p> </td> 
       <td> <p>数据结构是表的列的列表。 此列表指示列名和数据类型。</p> <p>执行下列操作之一：</p> 
        <ul> 
-        <li><b>选择已创建的数据结构</b></li> 
+        <li><b>Select已创建的数据结构</b></li> 
         <li><b>添加新数据结构</b> <p>单击<strong>[!UICONTROL 添加]</strong>以创建新的数据结构。</p> <p>有关详细信息，请参阅本文中的<a href="#set-up-the-data-structure" class="MCXref xref">设置数据结构</a>部分。</p> </li> 
         <li style="font-weight: bold;"> <p>将此字段留空</p> <p style="font-weight: normal;">如果不选择或添加数据结构，则数据库将仅包含主键。 如果您只想保存密钥，并且只想知道数据库中是否存在特定密钥，则此类数据库类型很有用。</p> </li> 
        </ul> </td> 

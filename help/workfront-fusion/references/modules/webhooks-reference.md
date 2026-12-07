@@ -11,9 +11,9 @@ product_v2:
 feature_v2:
   - id: c3a155b4-a54b-4a82-a3d2-c8f0f971673e
     internal-label: Workfront Fusion
-source-git-commit: 01689332f97c15b317e686d11a27cb4dc7e2e8bd
+source-git-commit: e6c44343cd4939fde7be15aad396391a8667a426
 workflow-type: tm+mt
-source-wordcount: '1322'
+source-wordcount: '1355'
 ht-degree: 9%
 ---
 # 即时触发器(webhook)
@@ -108,7 +108,7 @@ ht-degree: 9%
 
 ![计划设置](assets/schedule-setting.png)
 
-选择`Immediately`以在Workfront Fusion收到来自服务的新事件时立即运行方案。 这些事件会立即发送到队列中，然后在场景中按接收数据的顺序一次处理一个。
+Select `Immediately`用于在Workfront Fusion收到来自服务的新事件时立即运行场景。 这些事件会立即发送到队列中，然后在场景中按接收数据的顺序一次处理一个。
 
 当场景执行时，计算队列中等待的挂起事件的总数，场景执行的周期与挂起事件的数量相同，每个周期处理一个事件。
 
@@ -177,6 +177,8 @@ Workfront Fusion 会将 Webhook 的负载存储 30 天。 创建webhook有效负
 ## 自定义Webhook
 
 您可以创建自己的Webhook。 有关详细信息，请参阅[Webhooks](/help/workfront-fusion/references/apps-and-modules/universal-connectors/webhooks-updated.md)。
+
+有关在子方案中调用自定义webhook以及父方案是否等待响应的信息，请参阅文章“加速方案”中的[使用HTTP调用子方案](/help/workfront-fusion/create-scenarios/plan-a-scenario/speed-up-scenarios.md#call-a-child-scenario-with-http)。
 
 ## 资源
 

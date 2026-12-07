@@ -11,14 +11,15 @@ product_v2:
 feature_v2:
   - id: c3a155b4-a54b-4a82-a3d2-c8f0f971673e
     internal-label: Workfront Fusion
-source-git-commit: 01689332f97c15b317e686d11a27cb4dc7e2e8bd
+source-git-commit: e6c44343cd4939fde7be15aad396391a8667a426
 workflow-type: tm+mt
-source-wordcount: '29'
-ht-degree: 100%
+source-wordcount: '32'
+ht-degree: 90%
 ---
 # 计划场景：文章索引
 
 * [场景规划常见问题解答](/help/workfront-fusion/create-scenarios/plan-a-scenario/faq.md)
 * [将多个场景串联起来](/help/workfront-fusion/create-scenarios/plan-a-scenario/chain-scenarios.md)
+* [加速场景](/help/workfront-fusion/create-scenarios/plan-a-scenario/speed-up-scenarios.md)
 * [视频概述](/help/workfront-fusion/create-scenarios/plan-a-scenario/fusion-basics-videos.md)
 * [创建场景的工作流程](/help/workfront-fusion/create-scenarios/plan-a-scenario/create-a-scenario-workflow.md)

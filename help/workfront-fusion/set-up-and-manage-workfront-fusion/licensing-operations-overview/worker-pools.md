@@ -10,10 +10,10 @@ product_v2:
 feature_v2:
   - id: c3a155b4-a54b-4a82-a3d2-c8f0f971673e
     internal-label: Workfront Fusion
-source-git-commit: b800142d824927e5765eed50a831731e6b5d9925
+source-git-commit: e6c44343cd4939fde7be15aad396391a8667a426
 workflow-type: tm+mt
-source-wordcount: '483'
-ht-degree: 19%
+source-wordcount: '506'
+ht-degree: 18%
 ---
 # 工作人员池
 
@@ -58,6 +58,8 @@ ht-degree: 19%
 * 执行队列。
 
 执行场景时，场景会传递到工作池的执行队列中。 池中的工作进程不断从执行池中提取任务并并行处理它们。
+
+有关方案如何共享工作程序，以及如何加速或控制方案运行方式的更多信息，请参阅[加速方案](/help/workfront-fusion/create-scenarios/plan-a-scenario/speed-up-scenarios.md)。
 
 如果执行队列深度增加，并且正在使用所有现有工作进程，则Workfront Fusion将通过添加更多工作进程来自动缩放池。 这种扩展是动态的，并且是事件驱动的，这意味着无需您或您的组织采取任何操作，容量便会根据实时负载来获取或订立合同。
 

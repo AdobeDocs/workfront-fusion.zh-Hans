@@ -10,10 +10,10 @@ product_v2:
 feature_v2:
   - id: c3a155b4-a54b-4a82-a3d2-c8f0f971673e
     internal-label: Workfront Fusion
-source-git-commit: 01689332f97c15b317e686d11a27cb4dc7e2e8bd
+source-git-commit: e6c44343cd4939fde7be15aad396391a8667a426
 workflow-type: tm+mt
-source-wordcount: '302'
-ht-degree: 4%
+source-wordcount: '379'
+ht-degree: 3%
 ---
 # 编辑Webhook
 
@@ -56,3 +56,11 @@ ht-degree: 4%
 1. 在屏幕底部的蓝色横幅中，单击&#x200B;**编辑**。
 1. 对webhook进行任何所需的编辑。
 1. 单击&#x200B;**保存**&#x200B;以保存Webhook并返回Webhook列表。
+
+## 设置webhook的优先级
+
+工作池中的所有方案共享一个队列。 当许多场景争夺工作线程时，首先处理来自具有较高优先级的webhook的消息。 已运行的运行不会中断。
+
+您在&#x200B;**Webhooks**&#x200B;页面的&#x200B;**优先级**&#x200B;列中设置了webhook的优先级。 团队管理员、组织管理员和组织所有者可以更改webhook的优先级。
+
+有关详细信息，请参阅加速方案一文中的[Webhook优先级](/help/workfront-fusion/create-scenarios/plan-a-scenario/speed-up-scenarios.md#webhook-priority)。

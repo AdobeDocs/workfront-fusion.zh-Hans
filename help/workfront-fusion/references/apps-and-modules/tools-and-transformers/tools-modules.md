@@ -11,9 +11,9 @@ product_v2:
 feature_v2:
   - id: c3a155b4-a54b-4a82-a3d2-c8f0f971673e
     internal-label: Workfront Fusion
-source-git-commit: 01689332f97c15b317e686d11a27cb4dc7e2e8bd
+source-git-commit: e6c44343cd4939fde7be15aad396391a8667a426
 workflow-type: tm+mt
-source-wordcount: '2290'
+source-wordcount: '2317'
 ht-degree: 4%
 ---
 # [!UICONTROL 工具]
@@ -138,7 +138,7 @@ ht-degree: 4%
  <tbody> 
   <tr> 
    <td role="rowheader">[!UICONTROL 重置值]</td> 
-   <td> <p>选择您希望模块重置值的时间。 当您希望值从第一个值开始时。</p> 
+   <td> <p>Select。 当您希望值从第一个值开始时。</p> 
     <ul> 
      <li>[!UICONTROL After One cycle]</li> 
      <li>[!UICONTROL After one scenario run]</li> 
@@ -187,7 +187,7 @@ ht-degree: 4%
   </tr> 
   <tr> 
    <td>[!UICONTROL 变量生命周期] </td> 
-   <td> <p>选择您希望变量保持有效的时长（保持相同的值）。</p> 
+   <td> <p>Select希望变量保持有效期（保持相同的值）。</p> 
     <ul> 
      <li><strong>[!UICONTROL One cycle]</strong>：变量对一个周期有效。 当在一个场景运行中收到多个Webhook时，这非常有用，因为更多Webhook会创建更多周期。 </li> 
      <li><strong>[!UICONTROL One执行]</strong>：变量对一个方案执行有效。 一个执行可以包含一个或多个周期。</li> 
@@ -210,7 +210,7 @@ ht-degree: 4%
   </tr> 
   <tr> 
    <td>[!UICONTROL 变量生命周期] </td> 
-   <td> <p>选择您希望变量保持有效的时长（保持相同的值）。</p> 
+   <td> <p>Select希望变量保持有效期（保持相同的值）。</p> 
     <ul> 
      <li><strong>[!UICONTROL One cycle]</strong>：变量对一个周期有效。 在收到一个场景运行中的多个Webhook时（更多Webhook =更多周期）非常有用。 </li> 
      <li><strong>[!UICONTROL One执行]</strong>：变量对一个方案执行有效。 一个执行可以包含一个或多个周期。</li> 
@@ -228,6 +228,8 @@ ht-degree: 4%
 利用此模块，可将方案流延迟最多300秒（5分钟）。
 
 例如，如果要降低[!DNL target]服务服务器负载或在发送批量短信或电子邮件时模拟人的行为，此函数可能很有用。
+
+休眠方案保存对工作线程池中的其他方案不可用的工作线程。 有关详细信息，请参阅加速方案一文中的[睡眠](/help/workfront-fusion/create-scenarios/plan-a-scenario/speed-up-scenarios.md#sleeps)。
 
 <table style="table-layout:auto"> 
  <col> 
@@ -269,11 +271,11 @@ ht-degree: 4%
  <tbody> 
   <tr> 
    <td> <p>[!UICONTROL Source module]</p> </td> 
-   <td> <p>选择要从中聚合字段的模块。</p> </td> 
+   <td> <p>Select要从中聚合字段的模块。</p> </td> 
   </tr> 
   <tr> 
    <td> <p>[!UICONTROL 聚合函数]</p> </td> 
-   <td> <p>选择要用于聚合值的函数。</p> </td> 
+   <td> <p>Select要用于聚合值的函数。</p> </td> 
   </tr> 
   <tr> 
    <td> <p>[!UICONTROL 分组依据]</p> </td> 
@@ -300,19 +302,19 @@ ht-degree: 4%
  <tbody> 
   <tr> 
    <td> <p>[!UICONTROL Source module]</p> </td> 
-   <td> <p>选择要从中聚合字段的模块。</p> </td> 
+   <td> <p>Select要从中聚合字段的模块。</p> </td> 
   </tr> 
   <tr> 
    <td>[!UICONTROL 聚合字段]</td> 
-   <td> <p> 从上面选择的模块中选择包含要聚合到一个捆绑包中的值的字段。</p> </td> 
+   <td> <p> Select上面所选模块中包含要汇总到一个捆绑包中的值的字段。</p> </td> 
   </tr> 
   <tr> 
    <td> <p>[!UICONTROL 列分隔符]</p> </td> 
-   <td> <p>选择或输入分隔符类型，该分隔符将分隔结果捆绑中的字段值列。 如果选择[!UICONTROL 其他]，请在分隔符字段中输入要将值分隔的字符。</p> </td> 
+   <td> <p>Select或输入分隔符类型，以分隔所生成捆绑包中的字段值列。 如果选择[!UICONTROL 其他]，请在分隔符字段中输入要将值分隔的字符。</p> </td> 
   </tr> 
   <tr> 
    <td> <p>[!UICONTROL 行分隔符]</p> </td> 
-   <td> <p>选择或输入分隔符类型，该分隔符将分隔结果捆绑中的字段值行。 如果选择[!UICONTROL 其他]，请在分隔符字段中输入要将值分隔的字符。</p> </td> 
+   <td> <p>Select或输入分隔符类型，以分隔所生成捆绑包中的字段值行。 如果选择[!UICONTROL 其他]，请在分隔符字段中输入要将值分隔的字符。</p> </td> 
   </tr> 
   <tr> 
    <td> <p>[!UICONTROL 分组依据]</p> </td> 
@@ -320,7 +322,7 @@ ht-degree: 4%
   </tr> 
   <tr> 
    <td>[!UICONTROL 在出现空聚合后停止处理]</td> 
-   <td>选择此选项可在没有结果时停止方案。</td> 
+   <td>Select此选项可在没有结果时停止场景。</td> 
   </tr> 
  </tbody> 
 </table>
@@ -335,11 +337,11 @@ ht-degree: 4%
  <tbody> 
   <tr> 
    <td> <p>[!UICONTROL Source module]</p> </td> 
-   <td> <p>选择要从中聚合字段的模块。</p> </td> 
+   <td> <p>Select要从中聚合字段的模块。</p> </td> 
   </tr> 
   <tr> 
    <td> <p>[!UICONTROL 行分隔符]</p> </td> 
-   <td> <p>选择或输入分隔符类型，该分隔符将分隔结果捆绑中的字段值行。 如果选择[!UICONTROL 其他]，请在分隔符字段中输入要将值分隔的字符。</p> </td> 
+   <td> <p>Select或输入分隔符类型，以分隔所生成捆绑包中的字段值行。 如果选择[!UICONTROL 其他]，请在分隔符字段中输入要将值分隔的字符。</p> </td> 
   </tr> 
   <tr> 
    <td> <p>[!UICONTROL 分组依据]</p> </td> 
@@ -347,7 +349,7 @@ ht-degree: 4%
   </tr> 
   <tr> 
    <td>[!UICONTROL 在出现空聚合后停止处理]</td> 
-   <td>选择此选项可在没有结果时停止方案。</td> 
+   <td>Select此选项可在没有结果时停止场景。</td> 
   </tr> 
   <tr> 
    <td>[!UICONTROL 文本]</td> 
@@ -397,11 +399,11 @@ ht-degree: 4%
   </tr> 
   <tr> 
    <td>[!UICONTROL 输入数据代码页]</td> 
-   <td> <p>选择输入数据的编码类型。 </p> </td> 
+   <td> <p>Select输入数据的编码类型。 </p> </td> 
   </tr> 
   <tr> 
    <td> <p>[!UICONTROL 输出数据代码页]</p> </td> 
-   <td> <p>选择目标（输出）数据的编码类型。</p> </td> 
+   <td> <p>Select目标（输出）数据的编码类型。</p> </td> 
   </tr> 
  </tbody> 
 </table>
@@ -427,7 +429,7 @@ ht-degree: 4%
      <ul> 
       <li>有关元字符的完整列表，请参阅MDN Web文档中的<a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Regular_Expressions">正则表达式</a>。</li> 
       <li>有关如何创建正则表达式的教程，我们建议<a href="https://regexone.com/">RegexOne</a>。</li> 
-      <li>若要试验正则表达式，我们建议使用<a href="https://regex101.com/">正则表达式101</a>网站。 在左侧面板中选择ECMAScript (JavaScript) FLAVOR。</li> 
+      <li>若要试验正则表达式，我们建议使用<a href="https://regex101.com/">正则表达式101</a>网站。 在左侧面板中Select ECMAScript (JavaScript)风格。</li> 
      </ul> 
     </div> </td> 
   </tr> 
