@@ -66,7 +66,7 @@ ht-degree: 10%
 ## 映射整个数组
 
 1. 单击左侧面板中的&#x200B;**[!UICONTROL 方案]**&#x200B;选项卡。
-1. 选择要映射数组的方案。
+1. Select是您要映射数组的方案。
 1. 单击方案上的任意位置以进入方案编辑器。
 1. 在要将数组映射到的模块中，单击要在其中映射数组的字段。 这是数组映射到的字段。
 
@@ -76,7 +76,7 @@ ht-degree: 10%
 
    可以将任意数量的项添加到数组。
 
-您可以使用迭代器将数组划分为单独的包。 有关详细信息，请参阅Adobe Workfront Fusion[&#128279;](/help/workfront-fusion/references/modules/iterator-module.md)中的[!UICONTROL 迭代器]模块。
+您可以使用迭代器将数组划分为单独的包。 有关详细信息，请参阅Adobe Workfront Fusion](/help/workfront-fusion/references/modules/iterator-module.md)中的[[!UICONTROL 迭代器]模块。
 
 ## 将项目映射到新数组
 
