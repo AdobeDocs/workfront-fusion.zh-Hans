@@ -106,7 +106,7 @@ ht-degree: 11%
   </tr> 
   <tr> 
    <td>[!UICONTROL 元素类型]</td> 
-   <td> <p> 选择要从HTML代码中检索的元素类型。 </p> 
+   <td> <p> Select要从HTML代码中检索的元素类型。 </p> 
     <ul> 
      <li>[!UICONTROL 图像]</li> 
      <li>[!UICONTROL 链接]</li> 
@@ -134,7 +134,7 @@ ht-degree: 11%
   </tr> 
   <tr> 
    <td>[!UICONTROL 模式]</td> 
-   <td> <p>选择反映要从文本中解析的元素的图案。</p> <p>要输入自定义正则表达式，请从列表中选择自定义，然后在自定义正则表达式字段中输入自定义表达式。</td> 
+   <td> <p>Select可反映要从文本中解析的元素的模式。</p> <p>要输入自定义正则表达式，请从列表中选择自定义，然后在自定义正则表达式字段中输入自定义表达式。</td> 
   </tr> 
   <tr> 
    <td>[!UICONTROL 忽略重复发生次数]</td> 
@@ -155,7 +155,7 @@ ht-degree: 11%
   </tr> 
   <tr> 
    <td>[!UICONTROL 换行符] </td> 
-   <td> <p>选择换行符（换行符）的类型。</p> </td> 
+   <td> <p>Select换行符（换行符）的类型。</p> </td> 
   </tr> 
   <tr> 
    <td> <p>[!UICONTROL 大写标题]</p> </td> 
@@ -174,7 +174,7 @@ ht-degree: 11%
 
 * 有关元字符的完整列表，请参阅MDN Web文档中的[正则表达式](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Regular_Expressions)。
 * 有关如何创建正则表达式的教程，我们建议[RegexOne](https://regexone.com/)。
-* 若要试验正则表达式，我们建议使用[正则表达式101](https://regex101.com/)网站。 在左侧面板中选择ECMAScript (JavaScript) FLAVOR。
+* 若要试验正则表达式，我们建议使用[正则表达式101](https://regex101.com/)网站。 在左侧面板中Select ECMAScript (JavaScript)风格。
 
 <table style="table-layout:auto"> 
  <col> 
