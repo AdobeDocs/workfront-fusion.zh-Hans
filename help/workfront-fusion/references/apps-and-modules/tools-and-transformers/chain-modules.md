@@ -11,20 +11,12 @@ product_v2:
 feature_v2:
   - id: c3a155b4-a54b-4a82-a3d2-c8f0f971673e
     internal-label: Workfront Fusion
-source-git-commit: e6c44343cd4939fde7be15aad396391a8667a426
+source-git-commit: c2d18c84c10ee46bc67e41cd11bb04f0d58acd75
 workflow-type: tm+mt
-source-wordcount: '930'
-ht-degree: 10%
+source-wordcount: '858'
+ht-degree: 11%
 ---
 # Chain 模块
-
->[!IMPORTANT]
->
->此功能位于Beta中，不建议用于任务关键型生产工作流。 作为Beta功能，行为可能会发生更改，并且可能无法完全处理边缘情况。
->
->对于稳定集成，请考虑使用HTTP请求模块通过webhook触发第二个场景，此模式使用完全支持的基元，并为每个场景提供独立的执行控制。
->
->如果选择使用链接方案，请查看[将多个方案链接在一起](/help/workfront-fusion/create-scenarios/plan-a-scenario/chain-scenarios.md)以获取设计指南。
 
 使用“链”模块，可以将一个方案连接到另一个方案。
 
@@ -102,7 +94,7 @@ ht-degree: 10%
 > * **将此模块放在迭代器内时请务必小心。** 为大型迭代器中的每个项目调度子方案会创建大量平台负载。 考虑内嵌子方案的逻辑或在迭代器之外预先计算共享查找。
 > * **触发并忘记**&#x200B;意味着父级无法查看子级是否运行或成功。 仅在独立监视子级故障时使用。
 >
-> 有关完整的设计指南，请参阅[将多个方案链接在一起](https://experienceleague.adobe.com/zh-hans/docs/workfront-fusion/using/create-scenarios/plan-a-scenario/chain-scenarios)。
+> 有关完整的设计指南，请参阅[将多个方案链接在一起](https://experienceleague.adobe.com/en/docs/workfront-fusion/using/create-scenarios/plan-a-scenario/chain-scenarios)。
 
 >[!NOTE]
 >

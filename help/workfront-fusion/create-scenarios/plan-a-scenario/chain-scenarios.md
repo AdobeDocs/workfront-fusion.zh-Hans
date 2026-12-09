@@ -11,20 +11,12 @@ product_v2:
 feature_v2:
   - id: c3a155b4-a54b-4a82-a3d2-c8f0f971673e
     internal-label: Workfront Fusion
-source-git-commit: e6c44343cd4939fde7be15aad396391a8667a426
+source-git-commit: c2d18c84c10ee46bc67e41cd11bb04f0d58acd75
 workflow-type: tm+mt
-source-wordcount: '1780'
-ht-degree: 8%
+source-wordcount: '1701'
+ht-degree: 9%
 ---
 # 将多个场景串联起来
-
->[!IMPORTANT]
->
->此功能位于Beta中，不建议用于任务关键型生产工作流。 作为Beta功能，行为可能会发生更改，并且可能无法完全处理边缘情况。
->
->对于稳定集成，请考虑使用HTTP请求模块通过webhook触发第二个场景，此模式使用完全支持的基元，并为每个场景提供独立的执行控制。
->
->如果选择使用链接方案，请仔细查看本文中的设计指导和约束，特别是[最佳实践](#best-practices)部分。
 
 您可以将方案链接在一起，允许一个方案触发另一个方案，并将第二个方案的数据输出返回到第一个方案。 这允许创建更多模块化方案，您无需在多个方案中复制方案部分。
 
