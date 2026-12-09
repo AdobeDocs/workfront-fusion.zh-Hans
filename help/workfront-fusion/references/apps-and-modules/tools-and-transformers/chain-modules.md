@@ -11,20 +11,12 @@ product_v2:
 feature_v2:
   - id: c3a155b4-a54b-4a82-a3d2-c8f0f971673e
     internal-label: Workfront Fusion
-source-git-commit: e6c44343cd4939fde7be15aad396391a8667a426
+source-git-commit: c2d18c84c10ee46bc67e41cd11bb04f0d58acd75
 workflow-type: tm+mt
-source-wordcount: '930'
-ht-degree: 10%
+source-wordcount: '858'
+ht-degree: 11%
 ---
 # Chain 模块
-
->[!IMPORTANT]
->
->此功能位于Beta中，不建议用于任务关键型生产工作流。 作为Beta功能，行为可能会发生更改，并且可能无法完全处理边缘情况。
->
->对于稳定集成，请考虑使用HTTP请求模块通过webhook触发第二个场景，此模式使用完全支持的基元，并为每个场景提供独立的执行控制。
->
->如果选择使用链接方案，请查看[将多个方案链接在一起](/help/workfront-fusion/create-scenarios/plan-a-scenario/chain-scenarios.md)以获取设计指南。
 
 使用“链”模块，可以将一个方案连接到另一个方案。
 

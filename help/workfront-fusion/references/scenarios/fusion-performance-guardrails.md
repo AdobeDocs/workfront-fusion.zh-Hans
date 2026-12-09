@@ -11,10 +11,10 @@ product_v2:
 feature_v2:
   - id: c3a155b4-a54b-4a82-a3d2-c8f0f971673e
     internal-label: Workfront Fusion
-source-git-commit: 01689332f97c15b317e686d11a27cb4dc7e2e8bd
+source-git-commit: c2d18c84c10ee46bc67e41cd11bb04f0d58acd75
 workflow-type: tm+mt
-source-wordcount: '1445'
-ht-degree: 72%
+source-wordcount: '1366'
+ht-degree: 76%
 ---
 # Fusion 性能护栏
 
@@ -44,14 +44,6 @@ ht-degree: 72%
 
 * 虽然场景中模块数量没有上限，但如果超过 150 个模块，会对 Workfront Fusion 系统性能产生负面影响。 因此，我们不建议创建包含超过 150 个模块的场景。
 * 方案名称不能超过120个字符。
-
-## 链接方案
-
-* 场景链接功能位于Beta中，不建议用于任务关键型工作流。 作为Beta功能，行为可能会发生更改，并且可能无法完全处理边缘情况。
-
-  要获得稳定的集成，请考虑使用HTTP请求模块通过webhook触发第二个场景。 此模式使用完全支持的基元，并为每个场景提供独立的执行控制。
-
-  如果选择使用链接方案，请查看文章[将多个方案链接在一起](/help/workfront-fusion/create-scenarios/plan-a-scenario/chain-scenarios.md)中的设计指导和约束。
 
 ## 运营
 
