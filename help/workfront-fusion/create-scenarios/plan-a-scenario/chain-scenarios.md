@@ -11,9 +11,9 @@ product_v2:
 feature_v2:
   - id: c3a155b4-a54b-4a82-a3d2-c8f0f971673e
     internal-label: Workfront Fusion
-source-git-commit: c2d18c84c10ee46bc67e41cd11bb04f0d58acd75
+source-git-commit: d42b8322e18353d4e0e8313b112880e36e29ab1b
 workflow-type: tm+mt
-source-wordcount: '1701'
+source-wordcount: '1652'
 ht-degree: 9%
 ---
 # 将多个场景串联起来
@@ -115,10 +115,6 @@ Workfront Fusion使用数据结构将信息从父方案传输到子方案。 数
 ### 使用错误处理以确保响应
 
 由于父方案正在等待子方案的响应才可以继续，因此您必须确保已构建子方案，以便在遇到错误时提供响应。
-
-### 不要使用“最后提交触发器(CTL)”设置
-
-我们不建议将方案设置“最后提交触发器(CTL)”与链接方案一起使用。 如果需要对使用链接的方案执行重试行为，请使用具有定义的最大重试计数的错误处理路由显式实现它。
 
 ### 限制嵌套深度
 

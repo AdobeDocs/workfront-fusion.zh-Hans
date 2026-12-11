@@ -11,9 +11,9 @@ product_v2:
 feature_v2:
   - id: c3a155b4-a54b-4a82-a3d2-c8f0f971673e
     internal-label: Workfront Fusion
-source-git-commit: c2d18c84c10ee46bc67e41cd11bb04f0d58acd75
+source-git-commit: d42b8322e18353d4e0e8313b112880e36e29ab1b
 workflow-type: tm+mt
-source-wordcount: '858'
+source-wordcount: '823'
 ht-degree: 11%
 ---
 # Chain 模块
@@ -89,8 +89,6 @@ ht-degree: 11%
 >[!IMPORTANT]
 >
 > 在生产场景中配置此模块之前，请查看以下内容：
->
-> * **如果禁用“触发并忘记”，则不要在此方案上启用提交触发器**。 最后提交触发器将在暂停等待子响应时重试该方案，从而创建无限制的重试循环。
 > * **将此模块放在迭代器内时请务必小心。** 为大型迭代器中的每个项目调度子方案会创建大量平台负载。 考虑内嵌子方案的逻辑或在迭代器之外预先计算共享查找。
 > * **触发并忘记**&#x200B;意味着父级无法查看子级是否运行或成功。 仅在独立监视子级故障时使用。
 >
