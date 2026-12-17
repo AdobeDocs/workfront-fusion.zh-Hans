@@ -11,10 +11,10 @@ product_v2:
 feature_v2:
   - id: c3a155b4-a54b-4a82-a3d2-c8f0f971673e
     internal-label: Workfront Fusion
-source-git-commit: 78612057a0bfc76a7c9bf9d0efd6fc632a152369
+source-git-commit: 4b14a6cb125a94f7ba571202caf3004cd28b32f0
 workflow-type: tm+mt
-source-wordcount: '2755'
-ht-degree: 5%
+source-wordcount: '3658'
+ht-degree: 3%
 ---
 # 方案编辑器
 
@@ -68,6 +68,10 @@ Workfront Fusion正在将场景编辑器转换为新Experience。 在此过渡�
 * 询问AI按钮。
 * 更新了连接器选取器，具有类别导航和将收藏夹标记为内联的功能。
 * 一种深色模式，它遵循您的外观设置。
+* Designer设置，允许您自定义画布背景、链接样式、文本大小等。
+* 您自己的方案布局，您可以在不更改其他用户方案的情况下进行排列。
+* 可在模块浏览器中启动的收藏夹。
+* 注释：您可以在画布上的任何位置添加。
 * 折叠路由器以隐藏其路由的功能。
 * [Live Trail](/help/workfront-fusion/manage-scenarios/live-trail.md)，一个显示场景运行情况的面板。
 * 场景编辑器中现在内置了多个开发人员工具。
@@ -93,7 +97,7 @@ Workfront Fusion正在将场景编辑器转换为新Experience。 在此过渡�
 
 1. 单击左侧面板中的&#x200B;**[!UICONTROL 方案]** ![方案图标](assets/scenarios-icon.png)。
 1. 单击占位符模块以打开应用程序和服务列表。
-1. 选择要以开始的应用程序或服务：
+1. Select要开始使用的应用程序或服务：
 
    * 使用左侧的面板（[!UICONTROL 收藏夹]、[!UICONTROL 所有应用程序]、[!UICONTROL Adobe Workfront]、[!UICONTROL Adobe Firefly Services]、[!UICONTROL Adobe Creative和内容]、[!UICONTROL Adobe Cloud Services]、[!UICONTROL 生成AI]或[!UICONTROL 内置]）按类别浏览。
    * 在搜索框中输入搜索词以筛选列表。
@@ -111,6 +115,8 @@ Workfront Fusion正在将场景编辑器转换为新Experience。 在此过渡�
 * [咨询AI](#ask-ai)
 * [画布导航](#canvas-navigation)
 * [画布显示](#canvas-display)
+* [Designer设置](#designer-settings)
+* [您自己的方案布局](#your-own-layout-of-a-scenario)
 * [键盘快捷键](#keyboard-shortcuts)
 
 #### 编辑操作
@@ -122,7 +128,8 @@ Workfront Fusion正在将场景编辑器转换为新Experience。 在此过渡�
 | 操作 | 详细信息 |
 | ---------- | ---------- |
 | 方案名称 | 方案的名称显示在屏幕的左上方。 要重命名方案，请单击名称并输入新名称。 |
-| 紧凑视图 | 切换视图，画布上的模块将缩小为小图块，网格将变紧，长模块名称将换行而不是被切断。 切换视图不会重新加载场景。 |
+| 紧凑视图 | 切换视图，画布上的模块将缩小为小图块，网格将变紧，长模块名称将换行而不是被切断。 切换视图不会重新加载场景。 “紧凑”视图选项仅为您保存。 有关详细信息，请参阅[您自己的方案布局](#your-own-layout-of-a-scenario)。 |
+| Designer设置 | 打开Designer设置面板以自定义画布的外观和方案的布局方式。 有关详细信息，请参阅[Designer设置](#designer-settings)。 齿轮图标位于&#x200B;**[!UICONTROL 紧凑视图]**&#x200B;切换开关旁边。 |
 | 反馈 | 发送有关新体验的反馈。 此按钮位于场景编辑器的右上角，在紧凑视图切换旁边。 |
 | 撤消</br>![撤消图标](assets/undo-icon.png) | 撤消最近的操作，最近的操作放在最前面。 只能撤消当前会话中的操作。 |
 | 重做</br>![重做图标](assets/redo-icon.png) | 重做最近的操作。 只能从当前会话中重做操作。 |
@@ -148,10 +155,10 @@ Workfront Fusion正在将场景编辑器转换为新Experience。 在此过渡�
 | ---------- | ---------- |
 | 进行保存 <p>![保存图标](assets/save-icon-new.png)</p> | <p>保存场景后，三个点菜单下将显示一个新版本，以防您未来需要访问它。 之前保存的方案版本将在创建下一个方案版本后的60天内可用。 </p><p>为了保留超过60天的方案版本历史记录以供审核之用，我们建议将方案的蓝图保存并存档到其他位置。</p> |
 | 方案设置 <p>![方案设置图标](assets/scenario-settings-icon-new.png)</p> | 方案设置面板包含方案的高级设置。 有关可用设置的详细信息，请参阅[配置方案设置](/help/workfront-fusion/create-scenarios/config-scenarios-settings/configure-scenario-settings.md)。 不会为每次运行保留请求和响应详细信息。 要为方案的常规运行收集这些日志，请打开临时调试日志。 有关详细信息，请参阅[临时调试日志](/help/workfront-fusion/create-scenarios/config-scenarios-settings/configure-scenario-settings.md#temporary-debug-logs)。 |
-| 注释 <p>![注释图标](assets/notes-icon-new.png)</p> | 记录方案。 其他用户可以在场景中查看这些注释。 有关详细信息，请参阅[向方案添加注释](/help/workfront-fusion/create-scenarios/config-scenarios-settings/add-notes-to-scenario.md)。 |
-| 自动对齐 <p>![自动对齐图标](assets/auto-align-icon-new.png)</p> | 自动对齐场景中的模块。 |
+| 注释 <p>![注释图标](assets/notes-icon-new.png)</p> | 记录方案。 其他用户可以在场景中查看这些注释。 在新版Experience中，您可以在画布上的任意位置放置注释，并且您可以使用此按钮来显示或隐藏所有注释。 有关详细信息，请参阅[向方案添加注释](/help/workfront-fusion/create-scenarios/config-scenarios-settings/add-notes-to-scenario.md)。 |
+| 自动对齐 <p>![自动对齐图标](assets/auto-align-icon-new.png)</p> | 自动对齐场景中的模块。 间距由[Designer设置](#designer-settings)中的&#x200B;**[!UICONTROL 自动对齐间距]**&#x200B;设置设置。 自动对齐仅更改您自己的布局，而不调整其他用户看到的布局。 有关详细信息，请参阅[您自己的方案布局](#your-own-layout-of-a-scenario)。 |
 | 搜索 <p>![搜索图标](assets/search-modules-icon-new.png)</p> | 打开搜索（在Windows上按&#x200B;**Ctrl + K**&#x200B;或在Mac上按&#x200B;**⌘K**）。 搜索按名称或ID查找模块。 它还查找场景中的每个映射值、每个模块设置以及每个过滤条件。 每个结果都会显示找到匹配项的位置，例如&#x200B;_映射器·审批ID_，匹配的文本突出显示。 过滤器在其各自部分中列出。 要查找每个使用值的位置，请粘贴引用，如`{{1.name}}`。 搜索仅查找该引用，但不查找`{{21.name}}`或`{{1.names}}`。 单击结果以打开模块或过滤器。 匹配字段会简要高亮显示并滚动到视图中。 使用箭头键浏览过滤器结果时，画布会显示过滤器及其连接的两个模块。<!-- BECKY CHECK ME: Search row rewritten from the 11/2/26 release note (fusion-2026-11-2.md) (renamed from 'Search modules' to 'Search'). The old text also said you can search by module type or application; the release note does not mention that, so I removed it. Confirm, and confirm the icon and the tool tip label. --> |
-| 查找和替换 <p>![查找和替换图标](assets/find-and-replace-icon-new.png)</p> | <p>在方案的模块中搜索和替换变量、映射的值源或连接。 使用选项卡可以：</p><ul><li>在整个场景中或在一个模块中替换映射的变量。</li><li>将引用从一个源模块重新映射到另一个源模块。</li><li>将连接从同一应用程序复制到一个或所有兼容的模块。</li></ul><p>在进行更改之前，该面板会预览将受影响的模块。 在预览中选择一行以转到画布上的该模块。</p> <p>有关详细信息，请参阅[查找并替换方案中的变量、源和连接](/help/workfront-fusion/manage-scenarios/find-and-replace.md)。</p> |
+| 查找和替换 <p>![查找和替换图标](assets/find-and-replace-icon-new.png)</p> | <p>在方案的模块中搜索和替换变量、映射的值源或连接。 使用选项卡可以：</p><ul><li>在整个场景中或在一个模块中替换映射的变量。</li><li>将引用从一个源模块重新映射到另一个源模块。</li><li>将连接从同一应用程序复制到一个或所有兼容的模块。</li></ul><p>在进行更改之前，该面板会预览将受影响的模块。 在预览中Select一行，以转到画布上的该模块。</p> <p>有关详细信息，请参阅[查找并替换方案中的变量、源和连接](/help/workfront-fusion/manage-scenarios/find-and-replace.md)。</p> |
 | 片段 <p>![代码片段图标](assets/snippets-icon-new.png)</p> | <p>片段是另存为单位的方案部分。 要创建模块，请选择模块并将其另存为代码片段。 在“代码片段”面板中，您可以搜索、标记、预览、固定、排序和拖放代码片段，还可以导入和导出它们。 您可以与团队或组织共享代码片段，或直接将副本发送给其他用户。 共享代码片段将显示在其自己的选项卡中。</p> <p>有关详细信息，请参阅[保存和重用包含代码片段的方案部分](/help/workfront-fusion/create-scenarios/add-modules/use-snippets.md)。</p> |
 | 说明流程 <p>![说明流程图标](assets/explain-flow-icon-new.png)</p> | 查看动画，其中移动圆点显示数据如何在场景中流动。 |
 | 导出Blueprint <p>![导出Blueprint图标](assets/export-blueprint-icon-new.png)</p> | 导出当前方案的蓝图。 有关详细信息，请参阅[复制模块或方案](/help/workfront-fusion/create-scenarios/add-modules/copy-modules-or-scenarios.md)。 |
@@ -174,13 +181,29 @@ Workfront Fusion正在将场景编辑器转换为新Experience。 在此过渡�
 
 ![收藏夹面板](assets/favorites-new.png)
 
-您可以使用“收藏夹”图标添加常用模块。
+您可以使用“收藏夹”快速访问您经常使用的应用程序。
+
+要启动应用程序，请执行以下操作：
+
+1. 右键单击画布上的空白位置，然后选择&#x200B;**[!UICONTROL 添加模块]**&#x200B;以打开模块浏览器。
+1. 应用程序名称旁边的星形符号Select。
+
+   星级应用显示在模块浏览器顶部的&#x200B;**[!UICONTROL 收藏夹]**&#x200B;列表和底部工具栏的&#x200B;**[!UICONTROL 收藏夹]**&#x200B;部分中。
+
+要从收藏夹中删除某个应用程序，请再次选择其星标。
 
 | 操作 | 详细信息 |
 | ---------- | ---------- |
-| 您喜爱的连接器 | 此处显示您已标记为收藏的连接器。 |
-| “添加收藏夹”图标 | 单击此图标可选择要添加到收藏夹部分的另一个连接器。 |
+| 您最喜爱的应用程序 | 此处显示您已启动的应用。 |
+| “添加收藏夹”图标 | 单击此图标以选择另一个要添加到收藏夹部分的应用程序。 |
 | “溢出”图标 | 如果您的收藏夹超出工具栏的容纳范围，则会显示一个溢出（三个点）图标，以便您可以访问其余收藏夹。 |
+
+请牢记以下事项：
+
+* 您有一个适用于所有组织的收藏夹列表。 它会跨浏览器和设备跟踪您。
+* 您可以启动内置工具，如流量控制和工具。 它们显示在模块浏览器的&#x200B;**[!UICONTROL 收藏夹]**&#x200B;列表中。 工具栏已具有相应的按钮。
+* 仅存在于一个组织中的自定义应用程序仅会显示在您在该组织中的收藏夹中。
+* 您的收藏夹开始为空。 在此更改之前标记的收藏夹未转移。
 
 #### 咨询AI
 
@@ -212,6 +235,73 @@ Workfront Fusion正在将场景编辑器转换为新Experience。 在此过渡�
 | 深色模式 | 画布将遵循Adobe首选项下的深色外观设置，包括模块卡片、链接、面板、控件和状态信息。 |
 | 打开模块或过滤器 | 打开模块时，画布不再移动。 相反，模块会获得一个移动虚线轮廓。 打开筛选器时，它在连接上的标签将获得相同的轮廓。 轮廓颜色与模块的颜色相匹配，并自动调整以便它在明暗模式下保持可见。 |
 | 右侧面板 | 在画布右侧的同一面板中打开模块设置、模块检查、模块浏览器、查找和替换、代码片段、[实时跟踪](/help/workfront-fusion/manage-scenarios/live-trail.md)以及请求和响应详细信息。 </br>若要调整面板的大小，请拖动其左边缘使其变宽或变窄，或者双击该边缘以返回到默认宽度。 系统会记住您的宽度，包括从其他浏览器登录时的宽度。 在较小的屏幕上，面板会自动适应窗口。 当面板最大化时，您无法更改其宽度。 |
+
+#### Designer设置
+
+Designer设置可更改新方案编辑器的外观和行为。 系统会为用户保存设置，并将这些设置应用于每个场景。 他们会在浏览器和设备上跟踪您。 他们永远不会改变场景或队友看到的内容。 在“历史记录”和“未完成的执行”中查看执行时，也可以使用这些设置。
+
+要打开Designer设置，请单击&#x200B;**[!UICONTROL 压缩视图]**&#x200B;旁边的齿轮按钮。
+
+![Designer设置图标](assets/designer-settings-icon-new.png)
+
+>[!NOTE]
+>
+>如果未看到此按钮，则表明贵组织未启用此功能。
+
+画布设置：
+
+| 设置 | 详细信息 |
+| ---------- | ---------- |
+| [!UICONTROL 背景模式] | Select点、网格或无图案。 |
+| [!UICONTROL 背景颜色] | Select默认灰色，显示为圆圈的七种颜色之一，或&#x200B;**[!UICONTROL 自定义颜色]**。 Workfront Fusion使用浅色或深色来达到可读性。 |
+| [!UICONTROL 背景色调] | Select **[!UICONTROL Sweible]**、**[!UICONTROL Normal]**&#x200B;或&#x200B;**[!UICONTROL Strong]**。 |
+| [!UICONTROL 高对比度] | 打开以提高画布的对比度。 |
+| [!UICONTROL 微型图] | 显示或隐藏画布右下角的小型地图。 |
+| 拖动时[!UICONTROL 对齐网格] | 拖动模块时将模块靠齐网格。 这需要点或网格背景图案。 |
+| [!UICONTROL 显示模块ID] | 在画布上显示每个模块的ID。 |
+
+布局设置：
+
+| 设置 | 详细信息 |
+| ---------- | ---------- |
+| 自动对齐的[!UICONTROL 间距] | Select **[!UICONTROL 紧]**、**[!UICONTROL 正常]**&#x200B;或&#x200B;**[!UICONTROL 松动]**。 编辑时，画布会立即重新排列。 否则，下次自动对齐时将应用间距。 |
+| [!UICONTROL 链接样式] | <p>Select **[!UICONTROL 曲线]**&#x200B;或&#x200B;**[!UICONTROL 直]**。 直链接具有圆角。</p><p>此设置不会显示在EMS品牌体验中，其中链接显示为一行圆点。</p> |
+| [!UICONTROL 文本大小] | Select **[!UICONTROL 小]**、**[!UICONTROL 常规]**&#x200B;或&#x200B;**[!UICONTROL 大]**。 |
+
+要将所有设置恢复为原始值，请单击Designer设置底部的&#x200B;**[!UICONTROL 重置为默认值]**。
+
+#### 您自己的方案布局
+
+在新版Experience中，场景的排列方式仅为您保存。 以下操作只会更改您自己的布局：
+
+* 移动模块
+* 自动对齐
+* 打开或关闭紧凑视图
+* 折叠或展开路由器
+
+这些更改会自动保存。 它们不计为对方案的更改，不显示未保存的更改警告，并且不创建新方案版本。 添加、删除和设置模块仍会更改每个人的方案。
+
+请牢记以下事项：
+
+* “撤消”和“重做”适用于对方案所做的更改，而不适用于移动模块。
+* 如果您对场景具有仅查看访问权限，则仍可以打开或关闭紧凑视图并折叠路由器。 您需要编辑权限才能移动模块。
+* 历史记录和未完成执行可显示场景的安排。
+* 同一浏览器中，场景会在缩放级别和左侧位置重新打开。
+
+##### 共享您的布局
+
+Designer设置的&#x200B;**[!UICONTROL 我的布局]**&#x200B;部分具有以下选项：
+
+| 选项 | 详细信息 |
+| ---------- | ---------- |
+| [!UICONTROL 使其成为默认布局] | 将您的布置另存为方案的默认布局，用户将一直看到默认布局，直到他们自己布置方案为止。 这还可以保存场景。 您需要对方案的编辑访问权限。 |
+| [!UICONTROL 重置为共享布局] | 放弃您的排列并显示方案的默认布局。 只有在您自己安排了方案后，才会显示此选项。 |
+
+##### 默认布局的所有者
+
+最近选择&#x200B;**[!UICONTROL 使其成为默认布局]**&#x200B;的用户拥有默认布局。 这通常是创建方案的用户。 当所有者移动模块时，每个人的默认布局都会更改。 **[!UICONTROL 我的布局]**&#x200B;部分告诉所有者：“您设置了此方案的默认布局，因此您的更改会为每个人更新它。”
+
+经典体验始终显示默认布局。
 
 #### 键盘快捷键
 
