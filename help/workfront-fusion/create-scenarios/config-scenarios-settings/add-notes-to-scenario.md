@@ -12,10 +12,10 @@ product_v2:
 feature_v2:
   - id: c3a155b4-a54b-4a82-a3d2-c8f0f971673e
     internal-label: Workfront Fusion
-source-git-commit: 01689332f97c15b317e686d11a27cb4dc7e2e8bd
+source-git-commit: 4b14a6cb125a94f7ba571202caf3004cd28b32f0
 workflow-type: tm+mt
-source-wordcount: '256'
-ht-degree: 39%
+source-wordcount: '485'
+ht-degree: 21%
 ---
 # 为场景添加注释
 
@@ -52,6 +52,11 @@ ht-degree: 39%
 
 ## 添加注释
 
+* [在模块中添加注释](#add-a-note-to-a-module)
+* [在新Experience的画布上的任意位置添加注释](#add-a-note-anywhere-on-the-canvas-in-the-new-experience)
+
+### 在模块中添加注释
+
 1. 右键单击Workfront模块，然后单击&#x200B;**[!UICONTROL 添加备注]**。
 1. 在显示的注释中，单击“编辑”图标![“编辑”图标](assets/edit-note.png)。
 1. 输入注释的文本。
@@ -65,3 +70,23 @@ ht-degree: 39%
    当注释打开时，会在“注释”图标周围出现一个圆圈。
 
    ![带圆圈的注释图标](assets/notes-icon-with-circle.png)
+
+### 在新Experience的画布上的任意位置添加注释
+
+在新的场景Designer中，您还可以向画布上的空位置添加注释。
+
+有关新方案Designer的更多信息，请参阅方案编辑器一文中的[在新体验](/help/workfront-fusion/get-started-with-fusion/navigate-fusion/scenario-editor.md#use-the-scenario-editor-in-the-new-experience-recommended)中使用方案编辑器。
+
+1. 单击左侧面板中的&#x200B;**[!UICONTROL 方案]**。
+1. 找到所需的方案，然后单击名称。
+1. 单击方案上的任意位置以输入方案编辑器。
+1. 右键单击画布上的空白区域，然后单击“**[!UICONTROL 添加注释]**”。
+1. 在显示的注释中，单击“编辑”图标。
+1. 输入注释的文本，然后单击离开注释。 注释会自动保存。
+1. （可选）要移动注释，请将其拖动到新位置。
+1. （可选）要更改注释，请单击“编辑”图标，然后更改文本。
+1. （可选）要移除注释，请单击注释上的X。
+
+注释是方案的一部分，因此打开方案的每个人都可以看到它们。 要显示或隐藏所有注释，请单击工具栏中的&#x200B;**[!UICONTROL 注释]**&#x200B;按钮。 您仍然可以通过右键单击模块向模块添加注释。
+
+经典Experience会保留已添加到画布的注释，但不显示它们。

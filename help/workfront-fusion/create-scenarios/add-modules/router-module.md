@@ -11,9 +11,9 @@ product_v2:
 feature_v2:
   - id: c3a155b4-a54b-4a82-a3d2-c8f0f971673e
     internal-label: Workfront Fusion
-source-git-commit: cc160f0e8c2465b4f102b6d1755088335b2a9fe5
+source-git-commit: 4b14a6cb125a94f7ba571202caf3004cd28b32f0
 workflow-type: tm+mt
-source-wordcount: '1869'
+source-wordcount: '1882'
 ht-degree: 6%
 ---
 # 添加路由器模块并配置路由
@@ -65,7 +65,7 @@ ht-degree: 6%
 ### 将路由器模块添加到新版Experience中的场景（推荐）
 
 1. 单击左侧面板中的&#x200B;**[!UICONTROL 方案]**&#x200B;选项卡。
-1. 选择要添加路由器的方案。
+1. 在Select中，需要添加路由器。
 1. 单击方案上的任意位置以进入方案编辑器。
 1. 将鼠标悬停在要添加路由器的模块的右边缘上，然后在出现时单击&#x200B;**[!UICONTROL 添加其他模块]**。 在打开的列表中，选择&#x200B;**[!UICONTROL 内置]**&#x200B;类别，然后选择&#x200B;**[!UICONTROL 流量控制]** > **[!UICONTROL 路由器]**。
 
@@ -99,7 +99,7 @@ ht-degree: 6%
 ### 将路由器模块添加到经典体验中的场景
 
 1. 单击左侧面板中的&#x200B;**[!UICONTROL 方案]**&#x200B;选项卡。
-1. 选择要添加路由器的方案。
+1. 在Select中，需要添加路由器。
 1. 单击方案上的任意位置以进入方案编辑器。
 1. 在方案编辑器中，单击要添加路由器的模块的右句柄，然后在显示的模块列表中选择&#x200B;**[!UICONTROL 流量控制]** > **路由器**。
 
@@ -148,7 +148,7 @@ ht-degree: 6%
 ### 向新体验中的路由添加过滤器（推荐）
 
 1. 单击左侧面板中的&#x200B;**[!UICONTROL 方案]**&#x200B;选项卡。
-1. 选择要添加过滤器的方案。
+1. Select是您要添加过滤器的方案。
 1. 单击方案上的任意位置以进入方案编辑器。
 1. 左键单击要设置过滤器的路径。 这是路由器模块与路由的第一个模块之间的路径。
 
@@ -169,10 +169,10 @@ ht-degree: 6%
 ### 在经典体验中添加过滤器到路由
 
 1. 单击左侧面板中的&#x200B;**[!UICONTROL 方案]**&#x200B;选项卡。
-1. 选择要添加过滤器的方案。
+1. Select是您要添加过滤器的方案。
 1. 单击方案上的任意位置以进入方案编辑器。
 1. 单击要设置过滤器的路径上的扳手图标![扳手](assets/wrench-icon.png)。 这是路由器模块与路由的第一个模块之间的路径。
-1. 选择&#x200B;**设置筛选器。**
+1. Select **设置筛选器。**
 1. 在显示的面板的标签字段中，添加标签。 此标签显示在方案中。
 1. 配置筛选条件。
 
@@ -197,7 +197,7 @@ ht-degree: 6%
 ### 在新版Experience中配置后备路由（推荐）
 
 1. 单击左侧面板中的&#x200B;**[!UICONTROL 方案]**&#x200B;选项卡。
-1. 选择要添加回退路由的方案。
+1. Select是您要添加回退路由的方案。
 1. 单击方案上的任意位置以进入方案编辑器。
 1. 左键单击要设置过滤器的路径。 这是路由器模块与路由的第一个模块之间的路径。
 
@@ -215,10 +215,10 @@ ht-degree: 6%
 ### 在经典体验中配置后备路由
 
 1. 单击左侧面板中的&#x200B;**[!UICONTROL 方案]**&#x200B;选项卡。
-1. 选择要添加回退路由的方案。
+1. Select是您要添加回退路由的方案。
 1. 单击方案上的任意位置以进入方案编辑器。
 1. 单击要设置过滤器的路径上的扳手图标![扳手](assets/wrench-icon.png)。 这是路由器模块与路由的第一个模块之间的路径。
-1. 选择&#x200B;**设置筛选器。**
+1. Select **设置筛选器。**
 1. 在显示的面板的标签字段中，添加标签。 此标签显示在方案中。
 1. 启用后备路由复选框。
 
@@ -247,7 +247,7 @@ ht-degree: 6%
 
 折叠路由器不会移除或禁用任何内容。 当需要显示折叠路由器内部的模块时，搜索、验证、实时跟踪和执行历史记录会自动将其展开。
 
-折叠状态与场景一起保存，并可与撤消和重做配合使用。 当您查看方案执行时，将始终显示完整的方案。
+折叠状态仅为您保存，因此不会更改其他用户的场景。 有关详细信息，请参阅[您自己的方案布局](/help/workfront-fusion/get-started-with-fusion/navigate-fusion/scenario-editor.md#your-own-layout-of-a-scenario)。<!-- BECKY CHECK ME: The previous text said the folded state is saved with the scenario and works with undo and redo. The new handoff says folding is now saved only for the user and undo/redo do not apply to layout changes. Confirm the undo/redo part for folding. --> 当您查看方案执行时，将始终显示完整的方案。
 
 ## 示例：`if/else`用例
 

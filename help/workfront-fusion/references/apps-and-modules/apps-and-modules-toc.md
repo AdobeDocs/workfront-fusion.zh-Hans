@@ -16,10 +16,10 @@ feature_v2:
 topic_v2:
   - id: a004cc84-67b9-4a33-a3a7-8ec7273ef4dc
     internal-label: Metadata
-source-git-commit: 759bfd6f1cf59e597053db18c69f4aa724f60049
+source-git-commit: 6baa067b8dd78044868c6fbb6a93365fb47cec84
 workflow-type: tm+mt
-source-wordcount: '549'
-ht-degree: 87%
+source-wordcount: '557'
+ht-degree: 86%
 ---
 # Fusion 应用程序及其模块参考：文章索引
 
@@ -49,6 +49,7 @@ Fusion 为 Adobe 的众多产品和服务提供连接器。
 
 * [Adobe App Builder模块](/help/workfront-fusion/references/apps-and-modules/adobe-connectors/adobe-app-builder.md)
 * [Adobe Acrobat Sign 模块](/help/workfront-fusion/references/apps-and-modules/adobe-connectors/adobe-sign-modules.md)
+* [Acrobat模块中的Analyzer](/help/workfront-fusion/references/apps-and-modules/adobe-connectors/analyzer-in-acrobat-modules.md)
 * [Adobe Authenticator 模块](/help/workfront-fusion/references/apps-and-modules/adobe-connectors/adobe-authenticator-modules.md)
 * [Adobe Campaign 模块](/help/workfront-fusion/references/apps-and-modules/adobe-connectors/adobe-campaign-classic-connector.md)
 * [Adobe Content Tagger模块](/help/workfront-fusion/references/apps-and-modules/adobe-connectors/content-tagging-modules.md)
@@ -105,6 +106,7 @@ Fusion 为众多第三方应用程序提供连接器。
 * [电子邮件模块](/help/workfront-fusion/references/apps-and-modules/third-party-connectors/email-modules.md)
 * [Figma 模块](/help/workfront-fusion/references/apps-and-modules/third-party-connectors/figma-modules.md)
 * [GitHub 模块](/help/workfront-fusion/references/apps-and-modules/third-party-connectors/github.md)
+* [GitHub Copilot代理模块](/help/workfront-fusion/references/apps-and-modules/third-party-connectors/github-copilot-agent-modules.md)
 * [GitLab 模块](/help/workfront-fusion/references/apps-and-modules/third-party-connectors/gitlab-modules.md)
 * [Gmail 模块](/help/workfront-fusion/references/apps-and-modules/third-party-connectors/gmail-modules.md)
 * [Google 日历模块](/help/workfront-fusion/references/apps-and-modules/third-party-connectors/google-calendar-modules.md)
