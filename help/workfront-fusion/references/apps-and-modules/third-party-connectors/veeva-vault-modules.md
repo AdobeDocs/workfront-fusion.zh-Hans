@@ -16,10 +16,10 @@ topic_v2:
     internal-label: Metadata
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: cb90aa39325068566e17bbb102969a537e527dc2
+source-git-commit: 76135cf3f4591ad9462c59ba780abd5fd492f8cf
 workflow-type: tm+mt
-source-wordcount: '4353'
-ht-degree: 14%
+source-wordcount: '4415'
+ht-degree: 13%
 ---
 # Veeva Vault 模块
 
@@ -75,7 +75,7 @@ ht-degree: 14%
 
 您可以直接从Veeva Vault模块内创建与Veeva Vault帐户的连接。
 
-创建连接时，您可以选择是否使用密码，或者是否使用OAuth2身份验证。
+创建连接时，您可以选择是否使用密码，或者是否使用OAuth2身份验证。 有两种OAuth2连接类型。 一种使用客户端凭据授权类型，另一种使用授权代码授权类型。
 
 ### 使用用户名和密码连接到Veeva Vault
 
@@ -114,8 +114,15 @@ ht-degree: 14%
 
 ### 使用OAuth2身份验证连接到Veeva Vault
 
+Veeva Vault有两种类型的OAuth2连接。 Select与您的身份验证要求匹配的连接类型：
+
+* `Veeva Oauth 2`：使用客户端凭据授予类型。
+* `Veeva Oauth 2 (authorization code)`：使用授权码授予类型。
+
+这两种连接类型的字段相同。
+
 1. 在任何Veeva保险库模块中，单击“连接”字段旁边的&#x200B;**添加**。
-1. 在&#x200B;**连接类型**&#x200B;字段中，选择`Veeva Oauth 2`。
+1. 在&#x200B;**连接类型**&#x200B;字段中，选择`Veeva Oauth 2`或`Veeva Oauth 2 (authorization code)`。
 1. 填写以下字段。
 
    <table style="table-layout:auto"> 
@@ -128,7 +135,7 @@ ht-degree: 14%
       </tr> 
       <tr> 
        <td role="rowheader">授权服务器提供程序</td> 
-       <td> <p>选择要用于此身份验证的提供程序。</p> 
+       <td> <p>Select要用于此身份验证的提供程序。</p> 
        <p><b>注意：</b>选择Azure作为授权服务器提供程序时，Veeva Vault使用Azure AD客户端凭据。</p>
        </td> 
       </tr> 
@@ -234,11 +241,11 @@ ht-degree: 14%
   </tr> 
   <tr> 
    <td role="rowheader"> <p>类型</p> </td> 
-   <td> <p>选择您要创建文档、活页夹还是模板。</p> </td> 
+   <td> <p>Select（要创建文档、活页夹或模板）。</p> </td> 
   </tr> 
   <tr> 
-   <td role="rowheader">  <p>选择字段</p> </td> 
-   <td> <p>选择要为其输入数据的字段，然后在这些字段中输入数据。</td> 
+   <td role="rowheader">  <p>Select字段</p> </td> 
+   <td> <p>Select要为其输入数据的字段，然后在这些字段中输入数据。</td> 
   </tr> 
  </tbody> 
 </table>
@@ -261,7 +268,7 @@ ht-degree: 14%
   </tr> 
   <tr> 
    <td role="rowheader"><p>版本</p> </td> 
-   <td> <p>选择或映射要为其创建关系的版本的ID。</td> 
+   <td> <p>Select或映射要为其创建关系的版本的ID。</td> 
   </tr> 
   <tr> 
    <td role="rowheader"> <p>目标文档Id</p> </td> 
@@ -309,7 +316,7 @@ ht-degree: 14%
  <tbody> 
   <tr> 
    <td role="rowheader">注释类型 </td> 
-   <td> <p>选择要创建的注释类型。</p> </td> 
+   <td> <p>Select要创建的注释类型。</p> </td> 
   </tr> 
   <tr> 
    <td role="rowheader"> <p>类型</p> </td> 
@@ -344,8 +351,8 @@ ht-degree: 14%
    <td> <p>引用允许注释引用外部源。 对于要添加到注释的每个引用，单击<b>添加项</b>并输入引用的类型、文档版本ID和注释。</p> </td> 
   </tr> 
   <tr> 
-   <td role="rowheader"> <p>选择字段</p> </td> 
-   <td> <p>选择要为其提供值的字段，然后在每个字段中输入值。 可用字段取决于注释类型。</p> </td> 
+   <td role="rowheader"> <p>Select字段</p> </td> 
+   <td> <p>Select要为其提供值的字段，然后在每个字段中输入值。 可用字段取决于注释类型。</p> </td> 
   </tr> 
  </tbody> 
 </table>
@@ -365,7 +372,7 @@ ht-degree: 14%
   </tr> 
   <tr> 
    <td role="rowheader"> <p>类型</p> </td> 
-   <td> <p>选择要创建模板还是文档。</p> </td> 
+   <td> <p>Select（要创建模板或文档）。</p> </td> 
   </tr> 
   <tr> 
    <td role="rowheader">  <p>文件数据</p> </td> 
@@ -388,7 +395,7 @@ ht-degree: 14%
   </tr> 
   <tr> 
    <td role="rowheader"> <p>输入类型</p> </td> 
-   <td> <p>选择您提供的输入类型以创建这些关系。</p> <ul><li>CSV</li><li>JSON</li></ul></td> 
+   <td> <p>Select您为创建这些关系而提供的输入类型。</p> <ul><li>CSV</li><li>JSON</li></ul></td> 
   </tr> 
   <tr> 
    <td role="rowheader"> <p>文件数据</p> </td> 
@@ -452,11 +459,11 @@ ht-degree: 14%
   </tr> 
   <tr> 
    <td role="rowheader"> <p>类型</p> </td> 
-   <td> <p>选择您要删除文档、活页夹还是模板。</p> </td> 
+   <td> <p>Select（要删除文档、活页夹或模板）。</p> </td> 
   </tr> 
   <tr> 
    <td role="rowheader"><p>文档ID/绑定器ID/模板名称</p> </td> 
-   <td> <p>选择要删除的项目。</td> 
+   <td> <p>Select要删除的项目。</td> 
   </tr> 
  </tbody> 
 </table>
@@ -479,7 +486,7 @@ ht-degree: 14%
   </tr> 
   <tr> 
    <td role="rowheader"><p>版本</p> </td> 
-   <td> <p>选择或映射要删除其关系的版本的ID。</td> 
+   <td> <p>Select或映射您要为其删除关系的版本的ID。</td> 
   </tr> 
   <tr> 
    <td role="rowheader"><p>关系ID</p> </td> 
@@ -529,7 +536,7 @@ ht-degree: 14%
   </tr> 
   <tr> 
    <td role="rowheader"> <p>输入类型</p> </td> 
-   <td> <p>选择您提供的用于删除这些关系的输入类型。</p> <ul><li>CSV</li><li>JSON</li></ul></td> 
+   <td> <p>Select您为删除这些关系而提供的输入类型。</p> <ul><li>CSV</li><li>JSON</li></ul></td> 
   </tr> 
   <tr> 
    <td role="rowheader"> <p>文件数据</p> </td> 
@@ -556,11 +563,11 @@ ht-degree: 14%
   </tr> 
   <tr> 
    <td role="rowheader"> <p>类型</p> </td> 
-   <td> <p>选择您要下载文档还是模板。</p> </td> 
+   <td> <p>Select（下载文档或模板）。</p> </td> 
   </tr> 
   <tr> 
    <td role="rowheader"> <p>下载类型</p> </td> 
-   <td> <p>选择您要下载文档还是文档版本。</p> </td> 
+   <td> <p>Select（下载文档还是文档版本）。</p> </td> 
   </tr> 
   <tr> 
    <td role="rowheader"><p>文档ID/模板名称</p> </td> 
@@ -591,7 +598,7 @@ ht-degree: 14%
   </tr> 
   <tr> 
    <td role="rowheader"> <p>类型</p> </td> 
-   <td> <p>选择您要删除文档、活页夹还是模板。</p> </td> 
+   <td> <p>Select（要删除文档、活页夹或模板）。</p> </td> 
   </tr> 
   <tr> 
    <td role="rowheader"><p>来源</p> </td> 
@@ -626,11 +633,11 @@ ht-degree: 14%
   </tr> 
   <tr> 
    <td role="rowheader"> <p>类型</p> </td> 
-   <td> <p>选择是要检索文档、文件夹还是模板的数据。</p> </td> 
+   <td> <p>Select是检索文档、活页夹或模板的数据。</p> </td> 
   </tr> 
   <tr> 
    <td role="rowheader"><p>文档ID/绑定器ID/模板名称</p> </td> 
-   <td> <p>选择要为其检索数据的字段。</td> 
+   <td> <p>Select要为其检索数据的字段。</td> 
   </tr> 
  </tbody> 
 </table>
@@ -649,11 +656,11 @@ ht-degree: 14%
   </tr> 
   <tr> 
    <td role="rowheader"> <p>文档 ID</p> </td> 
-   <td> <p>选择或映射要检索注释的文档。 </p> </td> 
+   <td> <p>Select或映射要为其检索注释的文档。 </p> </td> 
   </tr> 
   <tr> 
    <td role="rowheader"><p>版本</p> </td> 
-   <td> <p>选择或映射要为其检索注释的版本的ID。</td> 
+   <td> <p>Select或映射要为其检索注释的版本的ID。</td> 
   </tr> 
   <tr> 
    <td role="rowheader">返回注释的最大数量</td> 
@@ -676,11 +683,11 @@ ht-degree: 14%
   </tr> 
   <tr> 
    <td role="rowheader"> <p>文档 ID</p> </td> 
-   <td> <p>选择或映射要检索其关系的文档。 </p> </td> 
+   <td> <p>Select或映射要检索其关系的文档。 </p> </td> 
   </tr> 
   <tr> 
    <td role="rowheader"><p>版本</p> </td> 
-   <td> <p>选择或映射要检索其关系的版本的ID。</td> 
+   <td> <p>Select或映射要检索其关系的版本的ID。</td> 
   </tr> 
   <tr> 
    <td role="rowheader">返回关系的最大数量</td> 
@@ -703,19 +710,19 @@ ht-degree: 14%
   </tr> 
   <tr> 
    <td role="rowheader"> <p>类型</p> </td> 
-   <td> <p>选择是对文档还是对文件夹执行操作。</p> </td> 
+   <td> <p>Select（无论您是对文档还是对文件夹执行操作）。</p> </td> 
   </tr> 
   <tr> 
    <td role="rowheader"><p>文档/文件夹</p> </td> 
-   <td> <p>选择要对其执行操作的文档或文件夹。</td> 
+   <td> <p>Select要对其执行操作的文档或文件夹。</td> 
   </tr> 
   <tr> 
    <td role="rowheader"><p>文档版本/绑定器版本</p> </td> 
-   <td> <p>选择要对其执行操作的文档或文件夹。</td> 
+   <td> <p>Select要对其执行操作的文档或文件夹。</td> 
   </tr> 
   <tr> 
    <td role="rowheader"><p>操作</p> </td> 
-   <td> <p>选择要对文档或文件夹执行的操作。</td> 
+   <td> <p>Select要对文档或文件夹执行的操作。</td> 
   </tr> 
  </tbody> 
 </table>
@@ -734,7 +741,7 @@ ht-degree: 14%
   </tr> 
   <tr> 
    <td role="rowheader"> <p>类型</p> </td> 
-   <td> <p>选择您要列出文档、绑定器还是模板。</p> </td> 
+   <td> <p>Select中列出文档、绑定器或模板。</p> </td> 
   </tr> 
   <tr> 
    <td role="rowheader">返回结果的最大数目</td> 
@@ -795,7 +802,7 @@ ht-degree: 14%
   </tr> 
   <tr> 
    <td role="rowheader"> <p>类型</p> </td> 
-   <td> <p>选择您要创建模板还是文档</p> </td> 
+   <td> <p>Select（创建模板或文档）</p> </td> 
   </tr> 
   <tr> 
    <td role="rowheader">  <p>文件数据</p> </td> 
@@ -818,7 +825,7 @@ ht-degree: 14%
   </tr> 
   <tr> 
    <td role="rowheader"> <p>类型</p> </td> 
-   <td> <p>选择是要创建文档、文档版本、绑定器还是模板。</p> </td> 
+   <td> <p>Select（要创建文档、文档版本、绑定器或模板）。</p> </td> 
   </tr> 
   <tr> 
    <td role="rowheader"> <p>ID/名称</p> </td> 
@@ -829,8 +836,8 @@ ht-degree: 14%
    <td> <p>输入或映射要更新的对象的ID或名称。</p> </td> 
   </tr> 
    <tr> 
-   <td role="rowheader">  <p>选择字段</p> </td> 
-   <td> <p>选择要为其输入数据的字段，然后在这些字段中输入数据。</td> 
+   <td role="rowheader">  <p>Select字段</p> </td> 
+   <td> <p>Select要为其输入数据的字段，然后在这些字段中输入数据。</td> 
   </tr> 
  </tbody> 
 </table>
@@ -857,7 +864,7 @@ ht-degree: 14%
   </tr> 
   <tr> 
    <td role="rowheader"> <p>类型</p> </td> 
-   <td> <p>选择是创建或复制记录，还是深度复制记录。</p> </td> 
+   <td> <p>Select是创建或复制记录，还是深度复制记录。</p> </td> 
   </tr> 
   <tr> 
    <td role="rowheader">迁移模式</td> 
@@ -896,15 +903,15 @@ ht-degree: 14%
   </tr> 
   <tr> 
    <td role="rowheader"> <p>类型</p> </td> 
-   <td> <p>选择是删除记录，还是级联删除记录。</p> </td> 
+   <td> <p>Select是删除记录，还是层叠删除记录。</p> </td> 
   </tr> 
   <tr> 
    <td role="rowheader">对象名称</td> 
-   <td>选择要删除的对象。</td> 
+   <td>Select要删除的对象。</td> 
   </tr> 
   <tr> 
    <td role="rowheader">记录 ID</td> 
-   <td>选择要删除的记录的ID。</td> 
+   <td>Select要删除的记录的ID。</td> 
   </tr> 
   <tr> 
    <td role="rowheader">外部 ID</td> 
@@ -927,11 +934,11 @@ ht-degree: 14%
   </tr> 
   <tr> 
    <td role="rowheader">对象名称</td> 
-   <td>选择要为其检索元数据的对象。</td> 
+   <td>Select要为其检索元数据的对象。</td> 
   </tr> 
   <tr> 
    <td role="rowheader">记录 ID</td> 
-   <td>选择要为其检索元数据的记录的ID。</td> 
+   <td>Select是要为其检索元数据的记录的ID。</td> 
   </tr> 
  </tbody> 
 </table>
@@ -950,7 +957,7 @@ ht-degree: 14%
   </tr> 
   <tr> 
    <td role="rowheader"> <p>检索本地化的标签</p> </td> 
-   <td> <p>选择“是”可检索label和label_plural对象字段的本地化（已翻译）字符串。</p> </td> 
+   <td> <p>Select是：检索label和label_plural对象字段的本地化（已翻译）字符串。</p> </td> 
   </tr> 
   <tr> 
    <td role="rowheader">返回结果的最大数目</td> 
@@ -975,7 +982,7 @@ ht-degree: 14%
   </tr> 
   <tr> 
    <td role="rowheader"> <p>类型</p> </td> 
-   <td> <p>选择是创建或复制记录，还是深度复制记录。</p> </td> 
+   <td> <p>Select是创建或复制记录，还是深度复制记录。</p> </td> 
   </tr> 
   <tr> 
    <td role="rowheader">迁移模式</td> 
@@ -991,7 +998,7 @@ ht-degree: 14%
   </tr> 
   <tr> 
    <td role="rowheader">记录 ID</td> 
-   <td>选择要更新的记录的ID。</td> 
+   <td>Select要更新的记录的ID。</td> 
   </tr> 
   <tr> 
    <td role="rowheader">State</td> 
@@ -1089,7 +1096,7 @@ ht-degree: 14%
   </tr> 
   <tr> 
    <td role="rowheader">无触发器</td> 
-   <td>选择“是”以绕过记录或文档触发器。</td> 
+   <td>Select是，用于绕过记录或文档触发器。</td> 
   </tr> 
  </tbody> 
 </table>
@@ -1116,7 +1123,7 @@ ht-degree: 14%
   </tr> 
   <tr> 
    <td role="rowheader">类型</td> 
-   <td> <p>选择要检索成功的作业还是失败的作业。</p> </td> 
+   <td> <p>Select是检索成功的作业还是检索失败的作业。</p> </td> 
   </tr> 
  </tbody> 
 </table>
@@ -1137,7 +1144,7 @@ ht-degree: 14%
   </tr> 
   <tr> 
    <td role="rowheader">选择主目录</td> 
-   <td>选择要从中列出项目的主目录。</td> 
+   <td>Select要从中列出项目的主目录。</td> 
   </tr> 
   <tr> 
    <td role="rowheader">订购</td> 
@@ -1145,7 +1152,7 @@ ht-degree: 14%
   </tr> 
   <tr> 
    <td role="rowheader">无触发器</td> 
-   <td>选择“是”以绕过记录或文档触发器。</td> 
+   <td>Select是，用于绕过记录或文档触发器。</td> 
   </tr> 
  </tbody> 
 </table>
@@ -1187,7 +1194,7 @@ ht-degree: 14%
   </tr> 
   <tr> 
    <td role="rowheader">正文类型</td> 
-   <td> <p>选择要随请求一起发送的主体类型：</p>
+   <td> <p>Select要随请求一起发送的主体类型：</p>
      <ul>
        <li><code>urlencoded</code></li>
        <li><code>multipart_form_data</code></li>
@@ -1260,7 +1267,7 @@ ht-degree: 14%
   </tr> 
   <tr> 
    <td role="rowheader"> <p>类型</p> </td> 
-   <td> <p>选择您要创建模板还是文档</p> </td> 
+   <td> <p>Select（创建模板或文档）</p> </td> 
   </tr> 
   <tr> 
    <td role="rowheader">  <p>文件数据</p> </td> 
@@ -1283,7 +1290,7 @@ ht-degree: 14%
   </tr> 
   <tr> 
    <td role="rowheader"> <p>审核类型</p> </td> 
-   <td> <p>选择要为其检索数据的审核类型。</p> </td> 
+   <td> <p>Select要为其检索数据的审核类型。</p> </td> 
   </tr> 
   <tr> 
    <td role="rowheader"> <p>开始日期</p> </td> 
@@ -1295,7 +1302,7 @@ ht-degree: 14%
   </tr> 
   <tr> 
    <td role="rowheader"> <p>结果URL </p> </td> 
-   <td> <p>如果要获取URL以下载结果的CSV，请选择CSV。</p> </td> 
+   <td> <p>如果您要获取URL以下载结果的CSV，请使用Select CSV。</p> </td> 
   </tr> 
   <tr> 
    <td role="rowheader">返回结果的最大数目</td> 
