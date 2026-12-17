@@ -97,11 +97,11 @@ ht-degree: 30%
       <td>选择连接服务帐户还是个人帐户。</td>
      </tr>
      <tr>
-      <td role="rowheader">[！UICONTROL Adobe IMS环境]（高级）</td>
-      <td>Select颁发凭据访问令牌的Adobe IMS环境。 默认值为<b>[！UICONTROL Production]</b>。</td>
+      <td role="rowheader">[!UICONTROL Adobe IMS环境]（高级）</td>
+      <td>Select颁发凭据访问令牌的Adobe IMS环境。 默认值为<b>[!UICONTROL Production]</b>。</td>
      </tr>
      <tr>
-      <td role="rowheader">[！UICONTROL代表用户]</td>
+      <td role="rowheader">[!UICONTROL 代表用户]</td>
       <td>
        <p>以<code>email:{email}</code>或<code>userid:{userGuid}</code>的格式输入此连接所代表的用户。</p>
        <p>上载文档需要此字段。 对于其他操作而言，它是可选的。 用户必须与您的技术帐户使用相同的帐户，并且必须列入允许列表。 如果将此字段留空，则会从访问令牌中获取调用方。</p>
@@ -112,7 +112,7 @@ ht-degree: 30%
       <td>输入Adobe Developer Console凭据中的客户端ID。</td>
      </tr>
      <tr>
-      <td role="rowheader">[！UICONTROL客户端密码]</td>
+      <td role="rowheader">[!UICONTROL 客户端密码]</td>
       <td>输入Adobe Developer Console凭据中的客户端密钥。</td>
      </tr>
      <tr>
@@ -155,7 +155,7 @@ ht-degree: 30%
    <td> <p>有关将[!DNL Analyzer in Acrobat]帐户连接到Workfront Fusion的说明，请参阅本文中的<a href="#connect-analyzer-in-acrobat-to-workfront-fusion" class="MCXref xref">将Acrobat中的Analyzer连接到Workfront Fusion</a>。</p> </td> 
   </tr> 
   <tr> 
-   <td role="rowheader">[！UICONTROL过滤器表达式]</td>
+   <td role="rowheader">[!UICONTROL 过滤器表达式]</td>
    <td>输入或映射筛选器表达式，作为[!DNL Analyzer in Acrobat] <code>FilterExpression</code>对象。 对象支持嵌套的<code>andExpressions</code>或<code>filter</code>。</td> 
   </tr> 
   <tr> 
@@ -163,23 +163,23 @@ ht-degree: 30%
    <td>输入或映射每个方案执行周期中您希望模块返回的最大文档数。 默认值为 <code>10</code>。</td> 
   </tr> 
   <tr> 
-   <td role="rowheader">[！UICONTROL文档ID]</td>
+   <td role="rowheader">[!UICONTROL 文档ID]</td>
    <td>对于每个要查找的文档，单击<b>添加项</b>并输入或映射文档的ID。</td> 
   </tr> 
   <tr> 
-   <td role="rowheader">[！UICONTROL收藏集ID]</td>
+   <td role="rowheader">[!UICONTROL 收藏集ID]</td>
    <td>输入或映射包含要查找的文档的集合的ID。</td> 
   </tr> 
   <tr> 
-   <td role="rowheader">[！UICONTROL连接器ID]</td>
+   <td role="rowheader">[!UICONTROL 连接器ID]</td>
    <td>输入或映射文档来源的连接器ID。</td> 
   </tr> 
   <tr> 
-   <td role="rowheader">[！UICONTROL属性ID]</td>
+   <td role="rowheader">[!UICONTROL 属性ID]</td>
    <td>对于要按其筛选文档的每个属性，单击<b>添加项</b>并输入或映射该属性的ID。</td> 
   </tr> 
   <tr> 
-   <td role="rowheader">[！UICONTROL状态]</td>
+   <td role="rowheader">[!UICONTROL 状态]</td>
    <td>对于要按其筛选文档的每个处理状态，单击<b>添加项</b>并选择状态。</td> 
   </tr> 
  </tbody> 
@@ -202,7 +202,7 @@ ht-degree: 30%
    <td>输入或映射要检索其详细信息和提取值的文档ID。</td> 
   </tr> 
   <tr> 
-   <td role="rowheader">[！UICONTROL收藏集ID]</td>
+   <td role="rowheader">[!UICONTROL 收藏集ID]</td>
    <td>输入或映射包含文档的集合的ID。</td> 
   </tr> 
  </tbody> 
@@ -229,7 +229,7 @@ ht-degree: 30%
    <td>从上一个模块中选择源文件，或映射源文件的名称和数据。</td> 
   </tr> 
   <tr> 
-   <td role="rowheader">[！UICONTROL收藏集ID]</td>
+   <td role="rowheader">[!UICONTROL 收藏集ID]</td>
    <td>对于要将文档添加到的每个集合，单击<b>添加项</b>并输入或映射集合的ID。</td> 
   </tr> 
  </tbody> 
@@ -254,19 +254,19 @@ ht-degree: 30%
    <td> <p>有关将[!DNL Analyzer in Acrobat]帐户连接到Workfront Fusion的说明，请参阅本文中的<a href="#connect-analyzer-in-acrobat-to-workfront-fusion" class="MCXref xref">将Acrobat中的Analyzer连接到Workfront Fusion</a>。</p> </td> 
   </tr> 
   <tr> 
-   <td role="rowheader">[！UICONTROL Include]</td>
+   <td role="rowheader">[!UICONTROL Include]</td>
    <td>对于每个要包含在响应中的属性源，单击<b>添加项</b>并输入或映射该源。 如果未添加任何模块，则模块默认为<code>user</code>。</td> 
   </tr> 
   <tr> 
-   <td role="rowheader">[！UICONTROL展开]</td>
+   <td role="rowheader">[!UICONTROL 展开]</td>
    <td>对于每个要包含在响应中的附加字段，请单击<b>添加项</b>，然后输入或映射该字段。 如果不添加任何响应，则响应不会展开。</td> 
   </tr> 
   <tr> 
-   <td role="rowheader">[！UICONTROL排除]</td>
+   <td role="rowheader">[!UICONTROL 排除]</td>
    <td>对于要从响应中排除的每个属性状态，单击<b>添加项</b>并输入或映射该状态。 如果不添加任何属性，则不会排除任何属性。</td> 
   </tr> 
   <tr> 
-   <td role="rowheader">[！UICONTROL收藏集ID]</td>
+   <td role="rowheader">[!UICONTROL 收藏集ID]</td>
    <td>输入或映射集合的ID (UUID)，以按其筛选属性。</td> 
   </tr> 
  </tbody> 
